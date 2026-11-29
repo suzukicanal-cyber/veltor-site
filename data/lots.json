@@ -1,5 +1,96 @@
 [
  {
+  "id": 11362,
+  "slug": "bmw-s-1000-rr-m-package-2026-11362",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "name": "BMW S 1000 RR M Package",
+  "raw": "BMW S1000RR M Package",
+  "year": 2026,
+  "km": 0,
+  "volume": "999 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2715000,
+  "priceLabel": "под ключ",
+  "date": "2026-11-28T18:15:17+00:00",
+  "features": [
+   "Без ДТП",
+   "В отличие от стандартной комплектации",
+   "Оригинальные опции: выхлоп Akrapovič"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Новый BMW S1000RR 2026 года в комплектации M Package, без ДТП. В отличие от стандартной комплектации, это мотоцикл в максимальной комплектации. Оригинальные опции: выхлоп Akrapovič, сиденье M (в комплекте пассажирское), рычаги M, подножки M, защита тормозного рычага M, тормоза M, карбоновые колёса. Также есть подогрев ручек, розетка питания, сигнализация, тюнинг выхлопа и тормозов"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/11362/1.jpg",
+   "catalog/11362/2.jpg",
+   "catalog/11362/3.jpg",
+   "catalog/11362/4.jpg",
+   "catalog/11362/5.jpg",
+   "catalog/11362/6.jpg",
+   "catalog/11362/7.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/11362",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 11355,
+  "slug": "bmw-s-1000-rr-m-package-2026-11355",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "name": "BMW S 1000 RR M Package",
+  "raw": "BMW S1000RR M Package",
+  "year": 2026,
+  "km": 5,
+  "volume": "999 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2379000,
+  "priceLabel": "под ключ",
+  "date": "2026-11-28T17:08:29+00:00",
+  "features": [
+   "Новый мотоцикл без пробега",
+   "Купить мотоцикл из Южной Кореи 🇰🇷"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Новый мотоцикл без пробега, без ДТП.Стоит на отдельном месте в подземном паркинге. В комплекте 2 ключа и руководство по эксплуатации"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/11355/1.jpg",
+   "catalog/11355/2.jpg",
+   "catalog/11355/3.jpg",
+   "catalog/11355/4.jpg",
+   "catalog/11355/5.jpg",
+   "catalog/11355/6.jpg",
+   "catalog/11355/7.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/11355",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 11336,
   "slug": "obyavlenie-2024-11336",
   "type": "moto",
@@ -8385,51 +8476,6 @@
   "orig": true
  },
  {
-  "id": 10182,
-  "slug": "bmw-s-1000-rr-2026-10182",
-  "type": "moto",
-  "brand": "BMW",
-  "model": "S 1000 RR",
-  "name": "BMW S 1000 RR",
-  "raw": "BMW S1000RR",
-  "year": 2026,
-  "km": 2,
-  "volume": "999 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 2364000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-22T05:00:07+00:00",
-  "features": [
-   "Практически новый мотоцикл",
-   "Состояние нового из коробки",
-   "ДТП и падений не было"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "Практически новый мотоцикл, состояние нового из коробки. Первая регистрация — июнь 2026 года. ДТП и падений не было."
-   },
-   {
-    "k": "li",
-    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
-   }
-  ],
-  "photos": [
-   "catalog/10182/1.jpg",
-   "catalog/10182/2.jpg",
-   "catalog/10182/3.jpg",
-   "catalog/10182/4.jpg",
-   "catalog/10182/5.jpg",
-   "catalog/10182/6.jpg",
-   "catalog/10182/7.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/10182",
-  "parser": 3,
-  "orig": true
- },
- {
   "id": 10173,
   "slug": "ducati-959-panigale-corse-2016-10173",
   "type": "moto",
@@ -10677,48 +10723,6 @@
    "catalog/9932/4.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/9932",
-  "parser": 3,
-  "orig": true
- },
- {
-  "id": 9916,
-  "slug": "bmw-s-1000-rr-m-package-carbon-wheels-2026-9916",
-  "type": "moto",
-  "brand": "BMW",
-  "model": "S 1000 RR",
-  "name": "BMW S 1000 RR M Package Carbon Wheels",
-  "raw": "BMW S1000RR M Package Carbon Wheels",
-  "year": 2026,
-  "km": null,
-  "volume": "999 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 2663000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-20T00:08:46+00:00",
-  "features": [
-   "Новый мотоцикл",
-   "Белый цвет",
-   "Без ДТП"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "BMW S1000RR M Package 2026 года, новый мотоцикл, объём двигателя 999 cc. Белый цвет, без ДТП. Богатая комплектация: карбоновые колёса, выхлоп Akrapovič, M-сиденье с пассажирским сиденьем, M-рычаги, M-подножки, M-защита ремня со стороны тормоза и M-тормозная система. Дополнительно: подогрев ручек, розетка питания, сигнализация, тюнинг выхлопной системы и тормозов. Продавец заявляет полную комплектацию, отличающуюся от стандартных вариантов."
-   },
-   {
-    "k": "li",
-    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
-   }
-  ],
-  "photos": [
-   "catalog/9916/1.jpg",
-   "catalog/9916/2.jpg",
-   "catalog/9916/3.jpg",
-   "catalog/9916/4.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/9916",
   "parser": 3,
   "orig": true
  },

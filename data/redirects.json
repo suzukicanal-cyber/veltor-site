@@ -42,7 +42,7 @@
  "bmw-s-1000-rr-m-package-2024-7892": "bmw-s-1000-rr-m-2024-8213",
  "bmw-s-1000-rr-race-package-2022-7713": "bmw-s-1000-rr-race-pack-2022-8907",
  "bmw-s-1000-rr-m-package-2025-7387": "bmw-s-1000-rr-2025-7872",
- "bmw-s-1000-rr-2026-7260": "bmw-s-1000-rr-2026-10182",
+ "bmw-s-1000-rr-2026-7260": "bmw-s-1000-rr-m-package-2026-11355",
  "bmw-s-1000-r-2026-6850": "bmw-s-1000-r-m-package-2026-9661",
  "bmw-s-1000-rr-2025-6782": "bmw-s-1000-rr-2025-11260",
  "bmw-s-1000-rr-m-2024-6755": "bmw-s-1000-rr-2024-6767",
@@ -86,7 +86,7 @@
  "bmw-s-1000-xr-2025-9677": "bmw-s-1000-xr-2025-10051",
  "bmw-r-1300-gs-2024-9928": "bmw-r-1300-gs-2024-10197",
  "bmw-m-1000-rr-full-carbon-2023-9251": "bmw-m-1000-rr-full-carbon-2023-10189",
- "bmw-s-1000-rr-m-package-2026-8039": "bmw-s-1000-rr-2026-10182",
+ "bmw-s-1000-rr-m-package-2026-8039": "bmw-s-1000-rr-m-package-2026-11355",
  "bmw-s-1000-r-2026-9729": "bmw-s-1000-r-2026-10225",
  "bmw-s-1000-r-2026-9279": "bmw-s-1000-r-2026-10225",
  "yamaha-yzf-r6-2020-9376": "yamaha-yzf-r6-2020-10539",
@@ -109,5 +109,7 @@
  "ktm-1290-super-adventure-s-2021-8770": "ktm-1290-super-adventure-s-2021-11111",
  "bmw-s-1000-rr-race-package-2025-10984": "bmw-s-1000-rr-2025-11260",
  "bmw-s-1000-rr-2023-11163": "bmw-s-1000-rr-2023-11325",
- "bmw-s-1000-rr-2025-7072": "bmw-s-1000-rr-race-pack-2025-11331"
+ "bmw-s-1000-rr-2025-7072": "bmw-s-1000-rr-race-pack-2025-11331",
+ "bmw-s-1000-rr-2026-10182": "bmw-s-1000-rr-m-package-2026-11355",
+ "bmw-s-1000-rr-m-package-carbon-wheels-2026-9916": "bmw-s-1000-rr-m-package-2026-11362"
 }
