@@ -1,5 +1,190 @@
 [
  {
+  "id": 11606,
+  "slug": "honda-cb650r-e-clutch-2024-11606",
+  "type": "moto",
+  "brand": "Honda",
+  "model": "CB650R",
+  "name": "Honda CB650R E-Clutch",
+  "raw": "Honda CB650R E-Clutch",
+  "year": 2024,
+  "km": 6995,
+  "volume": null,
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 991000,
+  "priceLabel": "под ключ",
+  "date": "2026-11-30T13:25:41+00:00",
+  "features": [
+   "Рулевые балансиры",
+   "Слайдеры рамы Evotech",
+   "Защитные элементы GB Racing"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Honda CB650R E-Clutch в зелёном цвете. Безаварийный мотоцикл в отличном состоянии. Установлены передний и задний видеорегистратор GNET 2CH, рулевые балансиры, слайдеры рамы Evotech, защитные элементы GB Racing, ветровое стекло, защита радиатора, скоростной USB-C порт и держатель телефона SP Connect. Двигатель, внешний вид и расходные элементы в хорошем состоянии. В комплекте оригинальная сервисная книжка и два ключа."
+   }
+  ],
+  "photos": [
+   "catalog/11606/1.jpg",
+   "catalog/11606/2.jpg",
+   "catalog/11606/3.jpg",
+   "catalog/11606/4.jpg",
+   "catalog/11606/5.jpg",
+   "catalog/11606/6.jpg",
+   "catalog/11606/7.jpg",
+   "catalog/11606/8.jpg",
+   "catalog/11606/9.jpg",
+   "catalog/11606/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/11606",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 11589,
+  "slug": "honda-cb650r-e-clutch-2025-11589",
+  "type": "moto",
+  "brand": "Honda",
+  "model": "CB650R",
+  "name": "Honda CB650R E-Clutch",
+  "raw": "Honda CB650R E-Clutch",
+  "year": 2025,
+  "km": 5000,
+  "volume": null,
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1102000,
+  "priceLabel": "под ключ",
+  "date": "2026-11-30T13:03:40+00:00",
+  "features": [
+   "Безаварийный мотоцикл",
+   "Отличное состояние",
+   "Близкое к новому"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Honda CB650R с электронной системой сцепления E-Clutch. Безаварийный мотоцикл, оригинальный матовый чёрный цвет и заводские элементы. Дополнительно установлены оригинальный двухканальный видеорегистратор GNET, USB-порт Komine и удлинённое ветровое стекло. Отличное состояние, близкое к новому."
+   }
+  ],
+  "photos": [
+   "catalog/11589/1.jpg",
+   "catalog/11589/2.jpg",
+   "catalog/11589/3.jpg",
+   "catalog/11589/4.jpg",
+   "catalog/11589/5.jpg",
+   "catalog/11589/6.jpg",
+   "catalog/11589/7.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/11589",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 11580,
+  "slug": "harley-davidson-fat-bob-114-2023-11580",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Fat Bob 114",
+  "name": "Harley-Davidson Fat Bob 114",
+  "raw": "Harley-Davidson Fat Bob 114",
+  "year": 2023,
+  "km": 5894,
+  "volume": "1868 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1596000,
+  "priceLabel": "под ключ",
+  "date": "2026-11-30T10:31:12+00:00",
+  "features": [
+   "Продавец пишет",
+   "Что мотор",
+   "По карточке на Passo без ДТП"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Выпуск 2023 года, зарегистрирован в августе 2024 года"
+   },
+   {
+    "k": "li",
+    "t": "Продавец пишет, что мотор, коробка передач и электрика в порядке. По карточке на Passo без ДТП"
+   },
+   {
+    "k": "li",
+    "t": "На фото: дуги, спинка и багажник"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/11580/1.jpg",
+   "catalog/11580/2.jpg",
+   "catalog/11580/3.jpg",
+   "catalog/11580/4.jpg",
+   "catalog/11580/5.jpg",
+   "catalog/11580/6.jpg",
+   "catalog/11580/7.jpg",
+   "catalog/11580/8.jpg",
+   "catalog/11580/9.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/11580",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 11573,
+  "slug": "bmw-r-1300-rt-2026-11573",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "R 1300 RT",
+  "name": "BMW R 1300 RT",
+  "raw": "BMW R1300RT",
+  "year": 2026,
+  "km": 2410,
+  "volume": "1300 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2686000,
+  "priceLabel": "под ключ",
+  "date": "2026-11-30T09:00:57+00:00",
+  "features": [
+   "Двигатель 1300 cc",
+   "Без ДТП",
+   "Установлен тюнингованный глушитель"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Двигатель 1300 cc. Без ДТП. Установлен тюнингованный глушитель, оригинальный экран в наличии. Дополнительно установлены беспроводная зарядка Quad Lock и расширитель боковой подставки. Состояние и комплектацию можно уточнить дополнительно."
+   }
+  ],
+  "photos": [
+   "catalog/11573/1.jpg",
+   "catalog/11573/2.jpg",
+   "catalog/11573/3.jpg",
+   "catalog/11573/4.jpg",
+   "catalog/11573/5.jpg",
+   "catalog/11573/6.jpg",
+   "catalog/11573/7.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/11573",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 11563,
   "slug": "mini-cooper-5-door-classic-2023-11563",
   "type": "car",
@@ -5616,54 +5801,6 @@
    "catalog/10832/10.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/10832",
-  "parser": 3,
-  "orig": true
- },
- {
-  "id": 10815,
-  "slug": "harley-davidson-fat-bob-114-2024-10815",
-  "type": "moto",
-  "brand": "Harley-Davidson",
-  "model": "Fat Bob 114",
-  "name": "Harley-Davidson Fat Bob 114",
-  "raw": "Harley-Davidson Fat Bob 114",
-  "year": 2024,
-  "km": 5894,
-  "volume": "1868 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1596000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-24T09:05:31+00:00",
-  "features": [
-   "Техническое состояние хорошее",
-   "Двигатель",
-   "Установлены защитные дуги"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "Цвет чёрный. Техническое состояние хорошее, двигатель, коробка и электрика без замечаний. Установлены защитные дуги, спинка пассажира с багажником и держатель для телефона на руле."
-   },
-   {
-    "k": "li",
-    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
-   }
-  ],
-  "photos": [
-   "catalog/10815/1.jpg",
-   "catalog/10815/2.jpg",
-   "catalog/10815/3.jpg",
-   "catalog/10815/4.jpg",
-   "catalog/10815/5.jpg",
-   "catalog/10815/6.jpg",
-   "catalog/10815/7.jpg",
-   "catalog/10815/8.jpg",
-   "catalog/10815/9.jpg",
-   "catalog/10815/10.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/10815",
   "parser": 3,
   "orig": true
  },
