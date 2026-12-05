@@ -1,5 +1,46 @@
 [
  {
+  "id": 12312,
+  "slug": "harley-davidson-sportster-s-2021-12312",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Sportster S",
+  "name": "Harley-Davidson Sportster S",
+  "raw": "Harley-Davidson Sportster S",
+  "year": 2021,
+  "km": 16500,
+  "volume": "1250 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1103000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-05T16:19:04+00:00",
+  "features": [
+   "Двигатель Revolution Max 1250",
+   "Современный мощный V-Twin",
+   "Мотоцикл без ДТП"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Harley-Davidson Sportster S в эффектном бордовом цвете. Двигатель Revolution Max 1250, современный мощный V-Twin. Мотоцикл без ДТП, в хорошем состоянии."
+   }
+  ],
+  "photos": [
+   "catalog/12312/1.jpg",
+   "catalog/12312/2.jpg",
+   "catalog/12312/3.jpg",
+   "catalog/12312/4.jpg",
+   "catalog/12312/5.jpg",
+   "catalog/12312/6.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/12312",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 12291,
   "slug": "renault-samsung-xm3-1-3-tce-re-signature-2022-12291",
   "type": "car",
@@ -1061,7 +1102,7 @@
   "slug": "bmw-k-1600-gt-719-2022-12209",
   "type": "moto",
   "brand": "BMW",
-  "model": "K 1600 GT",
+  "model": "K 1600 GT 719",
   "name": "BMW K 1600 GT 719",
   "raw": "BMW K1600GT 719",
   "year": 2022,
