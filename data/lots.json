@@ -1,5 +1,93 @@
 [
  {
+  "id": 12430,
+  "slug": "harley-davidson-street-glide-2025-12430",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Street Glide",
+  "name": "Harley-Davidson Street Glide",
+  "raw": "Harley-Davidson Street Glide",
+  "year": 2025,
+  "km": 1,
+  "volume": "1900 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2877000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-06T15:20:33+00:00",
+  "features": [
+   "Двигатель V-Twin",
+   "Механическая коробка передач",
+   "Дисковые тормоза"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Двигатель V-Twin, объём 1 900 cc. Механическая коробка передач, дисковые тормоза, ABS, аудиосистема. Цвет — синий металлик."
+   }
+  ],
+  "photos": [
+   "catalog/12430/1.jpg",
+   "catalog/12430/2.jpg",
+   "catalog/12430/3.jpg",
+   "catalog/12430/4.jpg",
+   "catalog/12430/5.jpg",
+   "catalog/12430/6.jpg",
+   "catalog/12430/7.jpg",
+   "catalog/12430/8.jpg",
+   "catalog/12430/9.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/12430",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 12421,
+  "slug": "harley-davidson-road-glide-2025-12421",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Road Glide",
+  "name": "Harley-Davidson Road Glide",
+  "raw": "Harley-Davidson Road Glide",
+  "year": 2025,
+  "km": 1689,
+  "volume": "1900 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2813000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-06T15:18:42+00:00",
+  "features": [
+   "Двигатель V-Twin",
+   "Механическая коробка передач",
+   "Дисковые тормоза"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Двигатель V-Twin, объём 1 900 cc. Механическая коробка передач, дисковые тормоза, ABS, аудиосистема. Цвет — красный."
+   }
+  ],
+  "photos": [
+   "catalog/12421/1.jpg",
+   "catalog/12421/2.jpg",
+   "catalog/12421/3.jpg",
+   "catalog/12421/4.jpg",
+   "catalog/12421/5.jpg",
+   "catalog/12421/6.jpg",
+   "catalog/12421/7.jpg",
+   "catalog/12421/8.jpg",
+   "catalog/12421/9.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/12421",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 12403,
   "slug": "bmw-s-1000-rr-2022-12403",
   "type": "moto",
