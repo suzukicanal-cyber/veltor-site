@@ -84,7 +84,7 @@
  "bmw-s-1000-r-2026-9555": "bmw-s-1000-r-2026-10037",
  "bmw-s-1000-r-2024-7996": "bmw-s-1000-r-2024-12067",
  "bmw-s-1000-xr-2025-9677": "bmw-s-1000-xr-2025-10051",
- "bmw-r-1300-gs-2024-9928": "bmw-r-1300-gs-2024-11437",
+ "bmw-r-1300-gs-2024-9928": "bmw-r-1300-gs-2024-12928",
  "bmw-m-1000-rr-full-carbon-2023-9251": "bmw-m-1000-rr-full-carbon-2023-10189",
  "bmw-s-1000-rr-m-package-2026-8039": "bmw-s-1000-rr-m-package-2026-11355",
  "bmw-s-1000-r-2026-9729": "bmw-s-1000-r-2026-10225",
@@ -115,7 +115,7 @@
  "bmw-s-1000-rr-m-package-2022-10637": "bmw-s-1000-rr-m-package-2022-11399",
  "bmw-s-1000-rr-2025-10992": "bmw-s-1000-rr-2025-11461",
  "bmw-r-1300-rs-2026-10265": "bmw-r-1300-rs-2026-11475",
- "bmw-r-1300-gs-2024-10197": "bmw-r-1300-gs-2024-11437",
+ "bmw-r-1300-gs-2024-10197": "bmw-r-1300-gs-2024-12928",
  "bmw-s-1000-r-2024-10033": "bmw-s-1000-r-2024-12067",
  "bmw-s-1000-r-2022-10020": "bmw-s-1000-r-2022-11465",
  "bmw-r-1300-rs-2026-7765": "bmw-r-1300-rs-2026-12561",
@@ -154,5 +154,9 @@
  "bmw-s-1000-xr-triple-black-2019-8749": "bmw-s-1000-xr-triple-black-2019-12623",
  "bmw-s-1000-rr-2025-11704": "bmw-s-1000-rr-2025-12810",
  "harley-davidson-sportster-s-2025-12772": "harley-davidson-sportster-s-2025-12814",
- "kawasaki-z-h2-se-abs-2023-7972": "kawasaki-z-h2-se-2023-12802"
+ "kawasaki-z-h2-se-abs-2023-7972": "kawasaki-z-h2-se-2023-12802",
+ "bmw-r-1300-gs-adventure-triple-black-2026-12757": "bmw-r-1300-gs-adventure-triple-black-2026-12987",
+ "bmw-r-1300-gs-adventure-triple-black-2025-12636": "bmw-r-1300-gs-adventure-triple-black-2025-12997",
+ "bmw-r-1300-gs-2024-11437": "bmw-r-1300-gs-2024-12928",
+ "triumph-rocket3r-2023-9103": "triumph-rocket-3r-2023-12952"
 }
