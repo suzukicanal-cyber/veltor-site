@@ -1,5 +1,787 @@
 [
  {
+  "id": 13199,
+  "slug": "bmw-s-1000-r-2023-13199",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 R",
+  "name": "BMW S 1000 R",
+  "raw": "BMW S1000R",
+  "year": 2023,
+  "km": 7500,
+  "volume": "999 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1394000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-11T12:58:04+00:00",
+  "features": [
+   "Хранение только на подземном паркинге",
+   "Тюнинг: глушитель Akrapovič",
+   "Купить мотоцикл из Южной Кореи 🇰🇷"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "BMW S1000R 2023 года в отличном состоянии — аккуратная эксплуатация, хранение только на подземном паркинге. На 7’000 km пройдено ТО у официального дилера BMW Motorrad в Сеуле с заменой моторного масла. Тюнинг: глушитель Akrapovič (сток в комплекте), передний и задний видеорегистраторы Gnet и зарядка, оригинальная защита радиатора BMW — всё установлено у официального дилера Motorrad"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13199/1.jpg",
+   "catalog/13199/2.jpg",
+   "catalog/13199/3.jpg",
+   "catalog/13199/4.jpg",
+   "catalog/13199/5.jpg",
+   "catalog/13199/6.jpg",
+   "catalog/13199/7.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13199",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13189,
+  "slug": "ducati-diavel-1260-s-2022-13189",
+  "type": "moto",
+  "brand": "Ducati",
+  "model": "Diavel 1260 S",
+  "name": "Ducati Diavel 1260 S",
+  "raw": "Ducati Diavel 1260 S",
+  "year": 2022,
+  "km": 6700,
+  "volume": "1198 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2091000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-11T09:08:40+00:00",
+  "features": [
+   "Black and Steel",
+   "Состояние отличное",
+   "Выхлоп Termignoni"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Black and Steel, пробег 6 тыс. км, состояние отличное"
+   },
+   {
+    "k": "p",
+    "t": "Выхлоп Termignoni (узаконен), подогрев ручек, защита. Техосмотр пройден в июле, масло менялось в июне."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13189/1.jpg",
+   "catalog/13189/2.jpg",
+   "catalog/13189/3.jpg",
+   "catalog/13189/4.jpg",
+   "catalog/13189/5.jpg",
+   "catalog/13189/6.jpg",
+   "catalog/13189/7.jpg",
+   "catalog/13189/8.jpg",
+   "catalog/13189/9.jpg",
+   "catalog/13189/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13189",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13180,
+  "slug": "ducati-diavel-1260-s-2021-13180",
+  "type": "moto",
+  "brand": "Ducati",
+  "model": "Diavel 1260 S",
+  "name": "Ducati Diavel 1260 S",
+  "raw": "Ducati Diavel 1260 S",
+  "year": 2021,
+  "km": 9000,
+  "volume": "1198 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1827000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-11T09:07:45+00:00",
+  "features": [
+   "Без ДТП и падений",
+   "Выхлоп Termignoni",
+   "Зеркала Stealth"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Пробег 9000 км, без ДТП и падений"
+   },
+   {
+    "k": "p",
+    "t": "Тюнинг на 16 млн ₩: полная оклейка в цвета заводской команды MotoGP и полиуретановая плёнка, выхлоп Termignoni (узаконен), зеркала Stealth, карбон Ducati Performance (крылья, накладки), складные рычаги, слайдеры Evotech, защита радиатора, крышки мотора Rizoma, 2 USB."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13180/1.jpg",
+   "catalog/13180/2.jpg",
+   "catalog/13180/3.jpg",
+   "catalog/13180/4.jpg",
+   "catalog/13180/5.jpg",
+   "catalog/13180/6.jpg",
+   "catalog/13180/7.jpg",
+   "catalog/13180/8.jpg",
+   "catalog/13180/9.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13180",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13170,
+  "slug": "ducati-diavel-v4-2024-13170",
+  "type": "moto",
+  "brand": "Ducati",
+  "model": "Diavel V4",
+  "name": "Ducati Diavel V4",
+  "raw": "Ducati Diavel V4",
+  "year": 2024,
+  "km": 4874,
+  "volume": "1158 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2158000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-11T09:06:19+00:00",
+  "features": [
+   "Чёрный",
+   "Без ДТП и падений",
+   "Два ключа"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Чёрный, в стоке: из доработок только регистратор на 2 камеры"
+   },
+   {
+    "k": "li",
+    "t": "В ноябре 2025 пройдено ТО Desmo в официальном сервисе Ducati Сеул"
+   },
+   {
+    "k": "li",
+    "t": "Без ДТП и падений, два ключа, резины ещё много"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13170/1.jpg",
+   "catalog/13170/2.jpg",
+   "catalog/13170/3.jpg",
+   "catalog/13170/4.jpg",
+   "catalog/13170/5.jpg",
+   "catalog/13170/6.jpg",
+   "catalog/13170/7.jpg",
+   "catalog/13170/8.jpg",
+   "catalog/13170/9.jpg",
+   "catalog/13170/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13170",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13160,
+  "slug": "ducati-diavel-v4-2023-13160",
+  "type": "moto",
+  "brand": "Ducati",
+  "model": "Diavel V4",
+  "name": "Ducati Diavel V4",
+  "raw": "Ducati Diavel V4",
+  "year": 2023,
+  "km": 9146,
+  "volume": "1158 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2025000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-11T09:05:40+00:00",
+  "features": [
+   "Красный",
+   "Ветровое стекло",
+   "Зеркала Rizoma Stealth"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Красный, пробег 9146 км"
+   },
+   {
+    "k": "p",
+    "t": "Ветровое стекло, зеркала Rizoma Stealth, рычаги Evotech, прозрачная крышка сцепления CNC Racing, слайдеры вилки и рамы, защита радиатора, регистратор на 2 камеры, держатель телефона."
+   },
+   {
+    "k": "li",
+    "t": "Масло и обе шины заменены, 4 ноября 2026 пройдено годовое ТО у официального дилера Ducati в Пусане"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13160/1.jpg",
+   "catalog/13160/2.jpg",
+   "catalog/13160/3.jpg",
+   "catalog/13160/4.jpg",
+   "catalog/13160/5.jpg",
+   "catalog/13160/6.jpg",
+   "catalog/13160/7.jpg",
+   "catalog/13160/8.jpg",
+   "catalog/13160/9.jpg",
+   "catalog/13160/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13160",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13150,
+  "slug": "ducati-diavel-v4-2023-13150",
+  "type": "moto",
+  "brand": "Ducati",
+  "model": "Diavel V4",
+  "name": "Ducati Diavel V4",
+  "raw": "Ducati Diavel V4",
+  "year": 2023,
+  "km": 9515,
+  "volume": "1158 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1958000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-11T09:04:44+00:00",
+  "features": [
+   "Без ДТП и падений",
+   "Состояние близкое к новому",
+   "Видеорегистратор Mio на 2 камеры"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Пробег 9515 км, без ДТП и падений, состояние близкое к новому"
+   },
+   {
+    "k": "p",
+    "t": "Видеорегистратор Mio на 2 камеры, слайдеры рамы и защита радиатора Evotech, держатель телефона SP Connect, USB-зарядка."
+   },
+   {
+    "k": "li",
+    "t": "Расходников осталось много"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13150/1.jpg",
+   "catalog/13150/2.jpg",
+   "catalog/13150/3.jpg",
+   "catalog/13150/4.jpg",
+   "catalog/13150/5.jpg",
+   "catalog/13150/6.jpg",
+   "catalog/13150/7.jpg",
+   "catalog/13150/8.jpg",
+   "catalog/13150/9.jpg",
+   "catalog/13150/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13150",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13140,
+  "slug": "renault-samsung-xm3-1-6-re-2023-13140",
+  "type": "car",
+  "brand": "Renault",
+  "model": "Samsung",
+  "name": "Renault Samsung XM3 1.6 RE",
+  "raw": "Renault Samsung XM3 1.6 RE",
+  "year": 2023,
+  "km": 56042,
+  "volume": "1.6 л",
+  "power": null,
+  "drive": "передний",
+  "gearbox": "вариатор",
+  "price": 1443000,
+  "priceLabel": "под ключ в Москве",
+  "date": "2026-12-11T09:03:36+00:00",
+  "features": [
+   "Двигатель: 123 л.с",
+   "LED-фары",
+   "Электроскладывание зеркал"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Двигатель: 123 л.с"
+   },
+   {
+    "k": "h",
+    "t": "Комплектация"
+   },
+   {
+    "k": "li",
+    "t": "LED-фары"
+   },
+   {
+    "k": "li",
+    "t": "Электроскладывание зеркал"
+   },
+   {
+    "k": "li",
+    "t": "Литые диски"
+   },
+   {
+    "k": "li",
+    "t": "Подогрев руля"
+   },
+   {
+    "k": "li",
+    "t": "Подрулевые лепестки"
+   },
+   {
+    "k": "li",
+    "t": "Кнопки управления на руле"
+   },
+   {
+    "k": "li",
+    "t": "Автозатемняющееся зеркало заднего вида"
+   },
+   {
+    "k": "li",
+    "t": "Hi-Pass"
+   },
+   {
+    "k": "li",
+    "t": "Центральный замок"
+   },
+   {
+    "k": "li",
+    "t": "Усилитель руля"
+   },
+   {
+    "k": "li",
+    "t": "Электростеклоподъёмники"
+   },
+   {
+    "k": "li",
+    "t": "Фронтальные подушки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "Боковые подушки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "Шторки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "ABS"
+   },
+   {
+    "k": "li",
+    "t": "Антипробуксовочная система (TCS)"
+   },
+   {
+    "k": "li",
+    "t": "Система стабилизации (ESC)"
+   },
+   {
+    "k": "li",
+    "t": "Датчики давления в шинах"
+   },
+   {
+    "k": "li",
+    "t": "Система контроля полосы (LDWS)"
+   },
+   {
+    "k": "li",
+    "t": "Парктроники передние и задние"
+   },
+   {
+    "k": "li",
+    "t": "Камера заднего вида"
+   },
+   {
+    "k": "li",
+    "t": "Круиз-контроль"
+   },
+   {
+    "k": "li",
+    "t": "Электронный ручник"
+   },
+   {
+    "k": "li",
+    "t": "Климат-контроль"
+   },
+   {
+    "k": "li",
+    "t": "Смарт-ключ"
+   },
+   {
+    "k": "li",
+    "t": "Центральный замок с ДУ"
+   },
+   {
+    "k": "li",
+    "t": "Датчик дождя"
+   },
+   {
+    "k": "li",
+    "t": "Автоматический свет фар"
+   },
+   {
+    "k": "li",
+    "t": "Мультимедийный экран"
+   },
+   {
+    "k": "li",
+    "t": "Bluetooth"
+   },
+   {
+    "k": "li",
+    "t": "USB"
+   },
+   {
+    "k": "li",
+    "t": "AUX"
+   },
+   {
+    "k": "li",
+    "t": "Кожаный салон"
+   },
+   {
+    "k": "li",
+    "t": "Подогрев передних сидений"
+   }
+  ],
+  "photos": [
+   "catalog/13140/1.jpg",
+   "catalog/13140/2.jpg",
+   "catalog/13140/3.jpg",
+   "catalog/13140/4.jpg",
+   "catalog/13140/5.jpg",
+   "catalog/13140/6.jpg",
+   "catalog/13140/7.jpg",
+   "catalog/13140/8.jpg",
+   "catalog/13140/9.jpg",
+   "catalog/13140/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/7/13140",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13130,
+  "slug": "renault-samsung-qm6-2-0-re-signature-2022-13130",
+  "type": "car",
+  "brand": "Renault",
+  "model": "Samsung",
+  "name": "Renault Samsung QM6 2.0 RE Signature",
+  "raw": "Renault Samsung QM6 2.0 RE Signature",
+  "year": 2022,
+  "km": 55221,
+  "volume": "2.0 л",
+  "power": null,
+  "drive": "передний",
+  "gearbox": "вариатор",
+  "price": 2313000,
+  "priceLabel": "под ключ в Москве",
+  "date": "2026-12-11T09:02:45+00:00",
+  "features": [
+   "Двигатель: 144 л.с",
+   "LED-фары",
+   "Электроскладывание зеркал"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Двигатель: 144 л.с"
+   },
+   {
+    "k": "h",
+    "t": "Комплектация"
+   },
+   {
+    "k": "li",
+    "t": "LED-фары"
+   },
+   {
+    "k": "li",
+    "t": "Электроскладывание зеркал"
+   },
+   {
+    "k": "li",
+    "t": "Литые диски"
+   },
+   {
+    "k": "li",
+    "t": "Рейлинги на крыше"
+   },
+   {
+    "k": "li",
+    "t": "Подогрев руля"
+   },
+   {
+    "k": "li",
+    "t": "Кнопки управления на руле"
+   },
+   {
+    "k": "li",
+    "t": "Автозатемняющееся зеркало заднего вида"
+   },
+   {
+    "k": "li",
+    "t": "Hi-Pass"
+   },
+   {
+    "k": "li",
+    "t": "Фронтальные подушки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "Боковые подушки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "Шторки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "ABS"
+   },
+   {
+    "k": "li",
+    "t": "Антипробуксовочная система (TCS)"
+   },
+   {
+    "k": "li",
+    "t": "Система стабилизации (ESC)"
+   },
+   {
+    "k": "li",
+    "t": "Датчики давления в шинах"
+   },
+   {
+    "k": "li",
+    "t": "Система контроля полосы (LDWS)"
+   },
+   {
+    "k": "li",
+    "t": "Парктроники передние и задние"
+   },
+   {
+    "k": "li",
+    "t": "Контроль слепых зон"
+   },
+   {
+    "k": "li",
+    "t": "Камера заднего вида"
+   },
+   {
+    "k": "li",
+    "t": "Адаптивный круиз-контроль"
+   },
+   {
+    "k": "li",
+    "t": "Электронный ручник"
+   },
+   {
+    "k": "li",
+    "t": "Климат-контроль"
+   },
+   {
+    "k": "li",
+    "t": "Смарт-ключ"
+   },
+   {
+    "k": "li",
+    "t": "Центральный замок с ДУ"
+   },
+   {
+    "k": "li",
+    "t": "Датчик дождя"
+   },
+   {
+    "k": "li",
+    "t": "Автоматический свет фар"
+   },
+   {
+    "k": "li",
+    "t": "Мультимедийный экран"
+   },
+   {
+    "k": "li",
+    "t": "Кожаный салон"
+   },
+   {
+    "k": "li",
+    "t": "Электрорегулировка водительского сиденья"
+   },
+   {
+    "k": "li",
+    "t": "Электрорегулировка пассажирского сиденья"
+   },
+   {
+    "k": "li",
+    "t": "Память сиденья водителя"
+   },
+   {
+    "k": "li",
+    "t": "Подогрев передних сидений"
+   },
+   {
+    "k": "li",
+    "t": "Подогрев задних сидений"
+   },
+   {
+    "k": "li",
+    "t": "Вентиляция передних сидений"
+   },
+   {
+    "k": "li",
+    "t": "Массаж сидений"
+   }
+  ],
+  "photos": [
+   "catalog/13130/1.jpg",
+   "catalog/13130/2.jpg",
+   "catalog/13130/3.jpg",
+   "catalog/13130/4.jpg",
+   "catalog/13130/5.jpg",
+   "catalog/13130/6.jpg",
+   "catalog/13130/7.jpg",
+   "catalog/13130/8.jpg",
+   "catalog/13130/9.jpg",
+   "catalog/13130/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/7/13130",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13124,
+  "slug": "honda-cbr650r-e-clutch-2025-13124",
+  "type": "moto",
+  "brand": "Honda",
+  "model": "CBR650R",
+  "name": "Honda CBR650R E-Clutch",
+  "raw": "Honda CBR650R E-Clutch",
+  "year": 2025,
+  "km": 7979,
+  "volume": "649 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 993000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-11T03:02:22+00:00",
+  "features": [
+   "Без ДТП",
+   "Держатель смартфона SP Connect",
+   "Усиленные рычаги руля"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Honda CBR650R E-Clutch в красном цвете. Без ДТП, объём двигателя 649 cc. Установлено дополнительное оборудование: защитные слайдеры рамы Evotech, держатель смартфона SP Connect, усиленные рычаги руля, тёмное ветровое стекло, задний хаггер, клипса боковой подножки, слайдеры переднего колеса, защита радиатора Evotech, крышка двигателя GBRacing, чёрные кофры GIVI G1 PRO. Имеются незначительные следы эксплуатации на правой подножке"
+   }
+  ],
+  "photos": [
+   "catalog/13124/1.jpg",
+   "catalog/13124/2.jpg",
+   "catalog/13124/3.jpg",
+   "catalog/13124/4.jpg",
+   "catalog/13124/5.jpg",
+   "catalog/13124/6.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13124",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13114,
+  "slug": "bmw-k-1600-b-grand-america-2024-13114",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "K 1600 B Grand America",
+  "name": "BMW K 1600 B Grand America",
+  "raw": "BMW K1600B Grand America",
+  "year": 2024,
+  "km": 10181,
+  "volume": null,
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2400000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-11T02:57:47+00:00",
+  "features": [
+   "Без ДТП",
+   "В отличном состоянии",
+   "Полностью оклеен защитной плёнкой PPF"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "BMW K1600B Grand America в цвете серый металлик. Без ДТП, в отличном состоянии. Полностью оклеен защитной плёнкой PPF. Незначительная потёртость только на правой подножке, остальные элементы без повреждений. Дополнительно установлены: штатные пассажирские подлокотники, защита кофров, двухканальный видеорегистратор, беспроводное зарядное устройство с держателем телефона. Остаток расходников — около 80%, передняя и задняя резина — около 90%. Пройдено ТО на 10 000 km."
+   }
+  ],
+  "photos": [
+   "catalog/13114/1.jpg",
+   "catalog/13114/2.jpg",
+   "catalog/13114/3.jpg",
+   "catalog/13114/4.jpg",
+   "catalog/13114/5.jpg",
+   "catalog/13114/6.jpg",
+   "catalog/13114/7.jpg",
+   "catalog/13114/8.jpg",
+   "catalog/13114/9.jpg",
+   "catalog/13114/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13114",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 13110,
   "slug": "honda-cbr500r-e-clutch-2026-13110",
   "type": "moto",
@@ -11201,49 +11983,6 @@
   "hdv": 2
  },
  {
-  "id": 11847,
-  "slug": "ducati-diavel-v4-2023-11847",
-  "type": "moto",
-  "brand": "Ducati",
-  "model": "Diavel V4",
-  "name": "Ducati Diavel V4",
-  "raw": "Ducati Diavel V4",
-  "year": 2023,
-  "km": 9515,
-  "volume": "1158 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1971000,
-  "priceLabel": "под ключ",
-  "date": "2026-12-02T12:46:48+00:00",
-  "features": [
-   "Красный цвет",
-   "Без ДТП",
-   "Техническое состояние без нареканий"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "Ducati Diavel V4 с двигателем V4 объёмом 1 158 cc, красный цвет. Без ДТП, техническое состояние без нареканий. Установлен двухканальный видеорегистратор Mio, защитные слайдеры рамы Evotech, защита радиатора Evotech, держатель смартфона SP Connect и USB-порт для зарядки Comine. Мотоцикл обслуживался, сохранилось много расходных материалов."
-   }
-  ],
-  "photos": [
-   "catalog/11847/1.jpg",
-   "catalog/11847/2.jpg",
-   "catalog/11847/3.jpg",
-   "catalog/11847/4.jpg",
-   "catalog/11847/5.jpg",
-   "catalog/11847/6.jpg",
-   "catalog/11847/7.jpg",
-   "catalog/11847/8.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/11847",
-  "parser": 3,
-  "hd": true,
-  "hdv": 2
- },
- {
   "id": 11836,
   "slug": "honda-gold-wing-tour-dct-airbag-2023-11836",
   "type": "moto",
@@ -11725,51 +12464,6 @@
    "catalog/11761/5.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/11761",
-  "parser": 3,
-  "hd": true,
-  "hdv": 2
- },
- {
-  "id": 11739,
-  "slug": "bmw-k-1600-b-grand-america-2024-11739",
-  "type": "moto",
-  "brand": "BMW",
-  "model": "K 1600 B Grand America",
-  "name": "BMW K 1600 B Grand America",
-  "raw": "BMW K1600B Grand America",
-  "year": 2024,
-  "km": 10181,
-  "volume": null,
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 2487000,
-  "priceLabel": "под ключ",
-  "date": "2026-12-01T11:44:23+00:00",
-  "features": [
-   "Без ДТП и падений",
-   "Полностью оклеен защитной плёнкой PPF",
-   "Боковые кофры"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "BMW K1600B Grand America в отличном состоянии, без ДТП и падений. Полностью оклеен защитной плёнкой PPF, повреждения имеются только на небольшой площадке подножки, остальные элементы защищены плёнкой и без повреждений. Установлен оригинальный выхлоп Akrapovič с оформленным изменением конструкции. Дополнительно: оригинальные кованые колёса BMW, боковые кофры, двухканальный видеорегистратор, беспроводная зарядка для телефона, крепление SP Connect и защитная плёнка PPF по всему мотоциклу. Остаток расходных материалов — около 80%, передняя и задняя шины — около 90%."
-   }
-  ],
-  "photos": [
-   "catalog/11739/1.jpg",
-   "catalog/11739/2.jpg",
-   "catalog/11739/3.jpg",
-   "catalog/11739/4.jpg",
-   "catalog/11739/5.jpg",
-   "catalog/11739/6.jpg",
-   "catalog/11739/7.jpg",
-   "catalog/11739/8.jpg",
-   "catalog/11739/9.jpg",
-   "catalog/11739/10.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/11739",
   "parser": 3,
   "hd": true,
   "hdv": 2
@@ -35641,44 +36335,6 @@
    "catalog/8859/4.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/8859",
-  "parser": 3,
-  "orig": true,
-  "hd": true,
-  "hdv": 2
- },
- {
-  "id": 8834,
-  "slug": "bmw-s-1000-r-2023-8834",
-  "type": "moto",
-  "brand": "BMW",
-  "model": "S 1000 R",
-  "name": "BMW S 1000 R",
-  "raw": "BMW S1000R",
-  "year": 2023,
-  "km": 7300,
-  "volume": "999 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1475000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-04T13:48:08+00:00",
-  "features": [
-   "Оригинальный глушитель сохранён"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "BMW S1000R без ДТП и падений. Установлены слайдеры рамы и защита двигателя. Оригинальный глушитель сохранён. Пройдено техническое обслуживание на 7 000 km в BMW Motorrad Seoul."
-   }
-  ],
-  "photos": [
-   "catalog/8834/1.jpg",
-   "catalog/8834/2.jpg",
-   "catalog/8834/3.jpg",
-   "catalog/8834/4.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/8834",
   "parser": 3,
   "orig": true,
   "hd": true,
