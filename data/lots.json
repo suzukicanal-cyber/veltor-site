@@ -1,5 +1,859 @@
 [
  {
+  "id": 13110,
+  "slug": "honda-cbr500r-e-clutch-2026-13110",
+  "type": "moto",
+  "brand": "Honda",
+  "model": "CBR500R",
+  "name": "Honda CBR500R E-Clutch",
+  "raw": "Honda CBR500R E-Clutch",
+  "year": 2026,
+  "km": 1700,
+  "volume": null,
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 951000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-10T14:42:31+00:00",
+  "features": [
+   "Версия E-Clutch в красной расцветке",
+   "Защита двигателя GB Racing",
+   "Слайдеры рамы Evotech"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Версия E-Clutch в красной расцветке. Первая регистрация — июль 2026 года. Мотоцикл приобретён у первого владельца, регулярно обслуживался с использованием оригинальных расходных материалов Honda. Установлено дополнительное оборудование: оригинальный красный ветровой обтекатель Honda, защита двигателя GB Racing, слайдеры рамы Evotech, защита радиатора Evotech, накладки на бак TechSpec, видеорегистратор GNET с двумя камерами, дополнительный USB-порт и крепление SP Connect. Дополнительное оборудование и опции обошлись владельцу почти в 2 млн KRW."
+   },
+   {
+    "k": "p",
+    "t": "История повреждения: было опрокидывание на малой скорости. В официальном дилерском центре Honda заменили повреждённые детали на новые оригинальные, за исключением нижней части крышки двигателя. Новая крышка уже заказана, срок ожидания — ориентировочно 1–6 недель. Оплаченный ремонт и замена остальных деталей выполнены."
+   }
+  ],
+  "photos": [
+   "catalog/13110/1.jpg",
+   "catalog/13110/2.jpg",
+   "catalog/13110/3.jpg",
+   "catalog/13110/4.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13110",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13105,
+  "slug": "yamaha-yzf-r7-2022-13105",
+  "type": "moto",
+  "brand": "Yamaha",
+  "model": "YZF-R7",
+  "name": "Yamaha YZF-R7",
+  "raw": "Yamaha R7",
+  "year": 2022,
+  "km": 8400,
+  "volume": null,
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 932000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-10T14:39:31+00:00",
+  "features": [
+   "Мотоцикл без ДТП",
+   "Падений и окрасов",
+   "Небольшой пробег"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Мотоцикл без ДТП, падений и окрасов. Первичная регистрация — декабрь 2025 года. Небольшой пробег, ухоженное состояние. По словам владельца, обслуживался качественным топливом, регулярно мылся и бережно эксплуатировался. Установлено дополнительное оборудование: карбоновая крышка двигателя Yamaha GB Racing, слайдеры рамы Evotech, защита радиатора Evotech, штатный квикшифтер Yamaha, накладки на грипсы TechSpec, видеорегистратор GNET с двумя камерами, цифровой блок управления 3.0, фиксированный держатель планшета SP Connect."
+   }
+  ],
+  "photos": [
+   "catalog/13105/1.jpg",
+   "catalog/13105/2.jpg",
+   "catalog/13105/3.jpg",
+   "catalog/13105/4.jpg",
+   "catalog/13105/5.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13105",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13098,
+  "slug": "bmw-s-1000-rr-race-pack-2025-13098",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "name": "BMW S 1000 RR Race Pack",
+  "raw": "BMW S1000RR Race Pack",
+  "year": 2025,
+  "km": 6400,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2168000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-10T14:36:07+00:00",
+  "features": [
+   "Мотоцикл в комплектации Race Pack",
+   "Без ДТП",
+   "Без падений и без окрасов"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Мотоцикл в комплектации Race Pack. Без ДТП, без падений и без окрасов. Выхлопная система — штатная, заменён короткий задний глушитель Установлен комплект обвеса Motard Meister с карбоновыми элементами."
+   }
+  ],
+  "photos": [
+   "catalog/13098/1.jpg",
+   "catalog/13098/2.jpg",
+   "catalog/13098/3.jpg",
+   "catalog/13098/4.jpg",
+   "catalog/13098/5.jpg",
+   "catalog/13098/6.jpg",
+   "catalog/13098/7.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13098",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13093,
+  "slug": "bmw-m1000rr-2026-13093",
+  "type": "moto",
+  "brand": "⭐BMW",
+  "model": "M1000RR⭐",
+  "name": "⭐BMW M1000RR⭐",
+  "raw": "⭐BMW M1000RR⭐",
+  "year": 2026,
+  "km": 6450,
+  "volume": null,
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2815000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-10T14:33:06+00:00",
+  "features": [
+   "Состояние — без ДТП",
+   "Видеорегистратор GNET G1PRO",
+   "Зарядное устройство Comine"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Состояние — без ДТП. Мотоцикл был распакован в марте 2026 года. Установлено дополнительное оборудование и тюнинг на общую сумму 7’806’000 KRW: оригинальное низкое сиденье BMW M, видеорегистратор GNET G1PRO (2 камеры), зарядное устройство Comine, держатель смартфона SP с виброгасителем, прозрачные грипсы Easy Grip, защита радиатора Evotech, главный тормозной цилиндр и рычаг сцепления Gilles Tooling, задние подножки Gilles Tooling MUE2, защитные дуги Gilles Tooling, нижний обтекатель Limberger, шины Michelin Power Cup 2 (120/200-55), карбоновые зеркала с указателями поворота и карбоновая крышка топливного бака. Заводские детали сохранены."
+   }
+  ],
+  "photos": [
+   "catalog/13093/1.jpg",
+   "catalog/13093/2.jpg",
+   "catalog/13093/3.jpg",
+   "catalog/13093/4.jpg",
+   "catalog/13093/5.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13093",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13086,
+  "slug": "kawasaki-ninja-h2-2015-13086",
+  "type": "moto",
+  "brand": "Kawasaki",
+  "model": "Ninja H2",
+  "name": "Kawasaki Ninja H2",
+  "raw": "Kawasaki Ninja H2",
+  "year": 2015,
+  "km": 44000,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2660000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-10T14:01:21+00:00",
+  "features": [
+   "Заявлен безаварийным",
+   "Оригинальные крылья Kawasaki H2R",
+   "Очистка ступиц и дроссельного узла"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Kawasaki Ninja H2 в белом цвете, объём двигателя 1000 cc. Заявлен безаварийным. Установлен полноразмерный карбоновый выхлоп Akrapovič с оформленной легализацией. Оригинальные крылья Kawasaki H2R (стоимостью около 5 млн вон). Богатая комплектация дополнительными опциями. В подарок — кастомный нижний обтекатель собственного изготовления. Недавно проведено комплексное обслуживание: проверка и регулировка клапанных зазоров, очистка ступиц и дроссельного узла, замена свечей зажигания, воздушного фильтра, натяжителя и цепи ГРМ. Аккумулятор заменён у официального дилера Kawasaki."
+   }
+  ],
+  "photos": [
+   "catalog/13086/1.jpg",
+   "catalog/13086/2.jpg",
+   "catalog/13086/3.jpg",
+   "catalog/13086/4.jpg",
+   "catalog/13086/5.jpg",
+   "catalog/13086/6.jpg",
+   "catalog/13086/7.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13086",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13079,
+  "slug": "harley-davidson-sportster-s-2021-13079",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Sportster S",
+  "name": "Harley-Davidson Sportster S",
+  "raw": "Harley-Davidson Sportster S",
+  "year": 2021,
+  "km": 9500,
+  "volume": "1250 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 991000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-10T11:55:46+00:00",
+  "features": [
+   "Видеорегистратор на 2 камеры",
+   "Экран с CarPlay",
+   "Подушка пассажира и брызговик"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Пробег 9500 км. Две недели назад в официальном сервисе заменены тормозная жидкость и моторное масло"
+   },
+   {
+    "k": "li",
+    "t": "Видеорегистратор на 2 камеры, экран с CarPlay (навигация, музыка), подушка пассажира и брызговик"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13079/1.jpg",
+   "catalog/13079/2.jpg",
+   "catalog/13079/3.jpg",
+   "catalog/13079/4.jpg",
+   "catalog/13079/5.jpg",
+   "catalog/13079/6.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13079",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13068,
+  "slug": "chevrolet-trailblazer-1-3-rs-2022-13068",
+  "type": "car",
+  "brand": "Chevrolet",
+  "model": "Trailblazer",
+  "name": "Chevrolet Trailblazer 1.3 RS",
+  "raw": "Chevrolet Trailblazer 1.3 RS",
+  "year": 2022,
+  "km": 42369,
+  "volume": "1.3 л",
+  "power": null,
+  "drive": "передний",
+  "gearbox": "вариатор",
+  "price": 2057000,
+  "priceLabel": "под ключ в Москве",
+  "date": "2026-12-10T10:47:17+00:00",
+  "features": [
+   "Двигатель: 156 л.с",
+   "LED-фары",
+   "Электропривод багажника"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Двигатель: 156 л.с"
+   },
+   {
+    "k": "h",
+    "t": "Комплектация"
+   },
+   {
+    "k": "li",
+    "t": "LED-фары"
+   },
+   {
+    "k": "li",
+    "t": "Электропривод багажника"
+   },
+   {
+    "k": "li",
+    "t": "Электроскладывание зеркал"
+   },
+   {
+    "k": "li",
+    "t": "Литые диски"
+   },
+   {
+    "k": "li",
+    "t": "Рейлинги на крыше"
+   },
+   {
+    "k": "li",
+    "t": "Подогрев руля"
+   },
+   {
+    "k": "li",
+    "t": "Кнопки управления на руле"
+   },
+   {
+    "k": "li",
+    "t": "Автозатемняющееся зеркало заднего вида"
+   },
+   {
+    "k": "li",
+    "t": "Hi-Pass"
+   },
+   {
+    "k": "li",
+    "t": "Центральный замок"
+   },
+   {
+    "k": "li",
+    "t": "Усилитель руля"
+   },
+   {
+    "k": "li",
+    "t": "Электростеклоподъёмники"
+   },
+   {
+    "k": "li",
+    "t": "Фронтальные подушки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "Боковые подушки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "Шторки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "ABS"
+   },
+   {
+    "k": "li",
+    "t": "Антипробуксовочная система (TCS)"
+   },
+   {
+    "k": "li",
+    "t": "Система стабилизации (ESC)"
+   },
+   {
+    "k": "li",
+    "t": "Датчики давления в шинах"
+   },
+   {
+    "k": "li",
+    "t": "Система контроля полосы (LDWS)"
+   },
+   {
+    "k": "li",
+    "t": "Задние парктроники"
+   },
+   {
+    "k": "li",
+    "t": "Камера заднего вида"
+   },
+   {
+    "k": "li",
+    "t": "Адаптивный круиз-контроль"
+   },
+   {
+    "k": "li",
+    "t": "Проекционный дисплей (HUD)"
+   },
+   {
+    "k": "li",
+    "t": "Электронный ручник"
+   },
+   {
+    "k": "li",
+    "t": "Климат-контроль"
+   },
+   {
+    "k": "li",
+    "t": "Смарт-ключ"
+   },
+   {
+    "k": "li",
+    "t": "Центральный замок с ДУ"
+   },
+   {
+    "k": "li",
+    "t": "Датчик дождя"
+   },
+   {
+    "k": "li",
+    "t": "Автоматический свет фар"
+   },
+   {
+    "k": "li",
+    "t": "Навигация"
+   },
+   {
+    "k": "li",
+    "t": "Мультимедийный экран"
+   },
+   {
+    "k": "li",
+    "t": "Bluetooth"
+   },
+   {
+    "k": "li",
+    "t": "USB"
+   },
+   {
+    "k": "li",
+    "t": "Кожаный салон"
+   },
+   {
+    "k": "li",
+    "t": "Электрорегулировка водительского сиденья"
+   },
+   {
+    "k": "li",
+    "t": "Подогрев передних сидений"
+   },
+   {
+    "k": "li",
+    "t": "Подогрев задних сидений"
+   },
+   {
+    "k": "li",
+    "t": "Вентиляция передних сидений"
+   }
+  ],
+  "photos": [
+   "catalog/13068/1.jpg",
+   "catalog/13068/2.jpg",
+   "catalog/13068/3.jpg",
+   "catalog/13068/4.jpg",
+   "catalog/13068/5.jpg",
+   "catalog/13068/6.jpg",
+   "catalog/13068/7.jpg",
+   "catalog/13068/8.jpg",
+   "catalog/13068/9.jpg",
+   "catalog/13068/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/7/13068",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13058,
+  "slug": "kia-morning-1-0-basic-plus-2018-13058",
+  "type": "car",
+  "brand": "Kia",
+  "model": "Morning",
+  "name": "Kia Morning 1.0 Basic Plus",
+  "raw": "Kia Morning 1.0 Basic Plus",
+  "year": 2018,
+  "km": 166709,
+  "volume": "1.0 л",
+  "power": null,
+  "drive": "передний",
+  "gearbox": "механика",
+  "price": 980000,
+  "priceLabel": "под ключ в Москве",
+  "date": "2026-12-10T10:10:18+00:00",
+  "features": [
+   "Двигатель: 76 л.с",
+   "Hi-Pass",
+   "Усилитель руля"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Двигатель: 76 л.с"
+   },
+   {
+    "k": "h",
+    "t": "Комплектация"
+   },
+   {
+    "k": "li",
+    "t": "Hi-Pass"
+   },
+   {
+    "k": "li",
+    "t": "Усилитель руля"
+   },
+   {
+    "k": "li",
+    "t": "Фронтальные подушки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "Боковые подушки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "Шторки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "ABS"
+   },
+   {
+    "k": "li",
+    "t": "Антипробуксовочная система (TCS)"
+   },
+   {
+    "k": "li",
+    "t": "Система стабилизации (ESC)"
+   },
+   {
+    "k": "li",
+    "t": "Датчики давления в шинах"
+   },
+   {
+    "k": "li",
+    "t": "USB"
+   },
+   {
+    "k": "li",
+    "t": "AUX"
+   }
+  ],
+  "photos": [
+   "catalog/13058/1.jpg",
+   "catalog/13058/2.jpg",
+   "catalog/13058/3.jpg",
+   "catalog/13058/4.jpg",
+   "catalog/13058/5.jpg",
+   "catalog/13058/6.jpg",
+   "catalog/13058/7.jpg",
+   "catalog/13058/8.jpg",
+   "catalog/13058/9.jpg",
+   "catalog/13058/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/7/13058",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13048,
+  "slug": "harley-davidson-sportster-s-2025-13048",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Sportster S",
+  "name": "Harley-Davidson Sportster S",
+  "raw": "Harley-Davidson Sportster S",
+  "year": 2025,
+  "km": 1700,
+  "volume": "1250 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1565000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-10T09:52:01+00:00",
+  "features": [
+   "Один владелец",
+   "ТО на 1600 км пройдено",
+   "Без замечаний;"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Выдан новым в декабре 2025 у дилера Harley-Davidson в Йонъине, один владелец"
+   },
+   {
+    "k": "li",
+    "t": "Пробег около 1700 км. ТО на 1600 км пройдено, без замечаний;"
+   },
+   {
+    "k": "p",
+    "t": "Защитные дуги, боковая сумка, быстрая беспроводная зарядка, индикатор C-Tech для контроля аккумулятора."
+   },
+   {
+    "k": "li",
+    "t": "Под дождь не попадал, хранился на подземной парковке"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13048/1.jpg",
+   "catalog/13048/2.jpg",
+   "catalog/13048/3.jpg",
+   "catalog/13048/4.jpg",
+   "catalog/13048/5.jpg",
+   "catalog/13048/6.jpg",
+   "catalog/13048/7.jpg",
+   "catalog/13048/8.jpg",
+   "catalog/13048/9.jpg",
+   "catalog/13048/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13048",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13038,
+  "slug": "harley-davidson-sportster-s-2025-13038",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Sportster S",
+  "name": "Harley-Davidson Sportster S",
+  "raw": "Harley-Davidson Sportster S",
+  "year": 2025,
+  "km": 800,
+  "volume": "1250 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1470000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-10T09:50:54+00:00",
+  "features": [
+   "Без ДТП",
+   "Полностью в стоке",
+   "Купить мотоцикл из Южной Кореи 🇰🇷"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Пробег 800 км, без ДТП, полностью в стоке"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13038/1.jpg",
+   "catalog/13038/2.jpg",
+   "catalog/13038/3.jpg",
+   "catalog/13038/4.jpg",
+   "catalog/13038/5.jpg",
+   "catalog/13038/6.jpg",
+   "catalog/13038/7.jpg",
+   "catalog/13038/8.jpg",
+   "catalog/13038/9.jpg",
+   "catalog/13038/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13038",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13028,
+  "slug": "harley-davidson-sportster-s-2025-13028",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Sportster S",
+  "name": "Harley-Davidson Sportster S",
+  "raw": "Harley-Davidson Sportster S",
+  "year": 2025,
+  "km": 4602,
+  "volume": "1250 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1407000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-10T09:50:10+00:00",
+  "features": [
+   "Один владелец с нового",
+   "Без ДТП и без слайдов",
+   "В остальном состояние как у нового"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Один владелец с нового. По документам 2025 год, но выдан из салона в апреле 2026 — заводская гарантия до марта 2028."
+   },
+   {
+    "k": "p",
+    "t": "Без ДТП и без слайдов; было лёгкое падение на месте на левую сторону, в остальном состояние как у нового."
+   },
+   {
+    "k": "li",
+    "t": "ТО на 1600 км пройдено, купон на 8000 км остался"
+   },
+   {
+    "k": "p",
+    "t": "Держатель телефона, защитные дуги, обработка C-Tech, удлинитель боковой подножки. Смарт-ключ, 2 обычных ключа, книжка и заводская коробка."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13028/1.jpg",
+   "catalog/13028/2.jpg",
+   "catalog/13028/3.jpg",
+   "catalog/13028/4.jpg",
+   "catalog/13028/5.jpg",
+   "catalog/13028/6.jpg",
+   "catalog/13028/7.jpg",
+   "catalog/13028/8.jpg",
+   "catalog/13028/9.jpg",
+   "catalog/13028/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13028",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13018,
+  "slug": "chevrolet-spark-1-0-lt-plus-2016-13018",
+  "type": "car",
+  "brand": "Chevrolet",
+  "model": "Spark",
+  "name": "Chevrolet Spark 1.0 LT Plus",
+  "raw": "Chevrolet Spark 1.0 LT Plus",
+  "year": 2016,
+  "km": 92578,
+  "volume": "1.0 л",
+  "power": null,
+  "drive": "передний",
+  "gearbox": "автомат",
+  "price": 986000,
+  "priceLabel": "под ключ в Москве",
+  "date": "2026-12-10T09:35:49+00:00",
+  "features": [
+   "Двигатель: 75 л.с",
+   "Электроскладывание зеркал",
+   "Литые диски"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Двигатель: 75 л.с"
+   },
+   {
+    "k": "h",
+    "t": "Комплектация"
+   },
+   {
+    "k": "li",
+    "t": "Электроскладывание зеркал"
+   },
+   {
+    "k": "li",
+    "t": "Литые диски"
+   },
+   {
+    "k": "li",
+    "t": "Кнопки управления на руле"
+   },
+   {
+    "k": "li",
+    "t": "Центральный замок"
+   },
+   {
+    "k": "li",
+    "t": "Усилитель руля"
+   },
+   {
+    "k": "li",
+    "t": "Электростеклоподъёмники"
+   },
+   {
+    "k": "li",
+    "t": "Фронтальные подушки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "Боковые подушки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "Шторки безопасности"
+   },
+   {
+    "k": "li",
+    "t": "ABS"
+   },
+   {
+    "k": "li",
+    "t": "Антипробуксовочная система (TCS)"
+   },
+   {
+    "k": "li",
+    "t": "Система стабилизации (ESC)"
+   },
+   {
+    "k": "li",
+    "t": "Датчики давления в шинах"
+   },
+   {
+    "k": "li",
+    "t": "Задние парктроники"
+   },
+   {
+    "k": "li",
+    "t": "Центральный замок с ДУ"
+   },
+   {
+    "k": "li",
+    "t": "Bluetooth"
+   },
+   {
+    "k": "li",
+    "t": "USB"
+   },
+   {
+    "k": "li",
+    "t": "AUX"
+   },
+   {
+    "k": "li",
+    "t": "Кожаный салон"
+   },
+   {
+    "k": "li",
+    "t": "Подогрев передних сидений"
+   }
+  ],
+  "photos": [
+   "catalog/13018/1.jpg",
+   "catalog/13018/2.jpg",
+   "catalog/13018/3.jpg",
+   "catalog/13018/4.jpg",
+   "catalog/13018/5.jpg",
+   "catalog/13018/6.jpg",
+   "catalog/13018/7.jpg",
+   "catalog/13018/8.jpg",
+   "catalog/13018/9.jpg",
+   "catalog/13018/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/7/13018",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 13010,
   "slug": "bmw-r-1300-gs-adventure-trophy-blue-2026-13010",
   "type": "moto",
@@ -1109,7 +1963,7 @@
   "slug": "harley-davidson-road-glide-114-2023-12909",
   "type": "moto",
   "brand": "Harley-Davidson",
-  "model": "Road Glide",
+  "model": "Road Glide 114",
   "name": "Harley-Davidson Road Glide 114",
   "raw": "Harley-Davidson Road Glide 114",
   "year": 2023,
@@ -1930,56 +2784,6 @@
    "catalog/12821/10.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/12821",
-  "parser": 3,
-  "hd": true,
-  "hdv": 2
- },
- {
-  "id": 12814,
-  "slug": "harley-davidson-sportster-s-2025-12814",
-  "type": "moto",
-  "brand": "Harley-Davidson",
-  "model": "Sportster S",
-  "name": "Harley-Davidson Sportster S",
-  "raw": "Harley-Davidson Sportster S",
-  "year": 2025,
-  "km": 4602,
-  "volume": "1250 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1400000,
-  "priceLabel": "под ключ",
-  "date": "2026-12-08T14:42:59+00:00",
-  "features": [
-   "Один владелец",
-   "Без ДТП",
-   "Без падений в движении"
-  ],
-  "body": [
-   {
-    "k": "li",
-    "t": "Harley-Davidson Sportster S 1250. Один владелец, цвет серый. По документам 2025 модельный год"
-   },
-   {
-    "k": "p",
-    "t": "Без ДТП, без падений в движении. Есть незначительный след от падения на левую сторону на месте. Состояние близкое к новому."
-   },
-   {
-    "k": "p",
-    "t": "Дополнительно установлены держатель телефона, защита рамы, выполнена работа с CTEK, удлинитель боковой подножки. В комплекте 1 смарт-ключ, 2 обычных ключа, сервисная книжка и документы о выдаче."
-   }
-  ],
-  "photos": [
-   "catalog/12814/1.jpg",
-   "catalog/12814/2.jpg",
-   "catalog/12814/3.jpg",
-   "catalog/12814/4.jpg",
-   "catalog/12814/5.jpg",
-   "catalog/12814/6.jpg",
-   "catalog/12814/7.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/12814",
   "parser": 3,
   "hd": true,
   "hdv": 2
@@ -34843,46 +35647,6 @@
   "hdv": 2
  },
  {
-  "id": 8846,
-  "slug": "yamaha-yzf-r7-2022-8846",
-  "type": "moto",
-  "brand": "Yamaha",
-  "model": "YZF-R7",
-  "name": "Yamaha YZF-R7",
-  "raw": "Yamaha R7",
-  "year": 2022,
-  "km": 8400,
-  "volume": null,
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 920000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-04T13:55:57+00:00",
-  "features": [
-   "Без ДТП и падений",
-   "С первого владельца",
-   "Установлены слайдеры рамы Evotech"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "Yamaha R7 в отличном состоянии, без ДТП и падений. С первого владельца, своевременно обслуживался и бережно эксплуатировался. Установлены слайдеры рамы Evotech, защита радиатора Evotech, крышка двигателя GB Racing, оригинальный Quick Shifter Yamaha, защита бака TechSpec, видеорегистратор 2CH и USB-порт."
-   }
-  ],
-  "photos": [
-   "catalog/8846/1.jpg",
-   "catalog/8846/2.jpg",
-   "catalog/8846/3.jpg",
-   "catalog/8846/4.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/8846",
-  "parser": 3,
-  "orig": true,
-  "hd": true,
-  "hdv": 2
- },
- {
   "id": 8834,
   "slug": "bmw-s-1000-r-2023-8834",
   "type": "moto",
@@ -46786,56 +47550,6 @@
   "origPhotos": [
    "catalog/7928/3.jpg",
    "catalog/7928/1.jpg"
-  ],
-  "hdv": 2
- },
- {
-  "id": 7924,
-  "slug": "harley-davidson-sportster-s-2025-7924",
-  "type": "moto",
-  "brand": "Harley-Davidson",
-  "model": "Sportster S",
-  "name": "Harley-Davidson Sportster S",
-  "raw": "Harley-Davidson Sportster S",
-  "year": 2025,
-  "km": 800,
-  "volume": null,
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1510000,
-  "priceLabel": "под ключ",
-  "date": "2026-10-24T01:47:24+00:00",
-  "features": [
-   "Без ДТП",
-   "Мотоцикл в заводской комплектации"
-  ],
-  "body": [
-   {
-    "k": "li",
-    "t": "Без ДТП"
-   },
-   {
-    "k": "li",
-    "t": "Мотоцикл в заводской комплектации, без дополнительного тюнинга и доработок"
-   },
-   {
-    "k": "li",
-    "t": "Пробег всего 800 км"
-   }
-  ],
-  "photos": [
-   "catalog/7924/1.jpg",
-   "catalog/7924/2.jpg",
-   "catalog/7924/3.jpg",
-   "catalog/7924/4.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/7924",
-  "parser": 3,
-  "hd": true,
-  "origPhotos": [
-   "catalog/7924/1.jpg",
-   "catalog/7924/2.jpg"
   ],
   "hdv": 2
  },
