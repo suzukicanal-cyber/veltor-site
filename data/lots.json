@@ -1,5 +1,46 @@
 [
  {
+  "id": 13366,
+  "slug": "bmw-r-1300-rt-option-719-2026-13366",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "R 1300 RT",
+  "name": "BMW R 1300 RT Option 719",
+  "raw": "BMW R 1300 RT Option 719",
+  "year": 2026,
+  "km": 8200,
+  "volume": "1300 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2655000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-14T01:56:49+00:00",
+  "features": [
+   "Без ДТП",
+   "Падений и скользящих повреждений",
+   "Мотоцикл практически как новый"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "BMW R 1300 RT в исполнении Option 719. Богатая комплектация с оригинальными боковыми кофрами и центральным кофром. Установлена оригинальная защита двигателя Wunderlich. Без ДТП, падений и скользящих повреждений. Остальные элементы в заводском состоянии, мотоцикл практически как новый. Пройдены регламентные проверки на 1’000 и 5’000 km."
+   }
+  ],
+  "photos": [
+   "catalog/13366/1.jpg",
+   "catalog/13366/2.jpg",
+   "catalog/13366/3.jpg",
+   "catalog/13366/4.jpg",
+   "catalog/13366/5.jpg",
+   "catalog/13366/6.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13366",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 13357,
   "slug": "harley-davidson-street-glide-special-114-2022-13357",
   "type": "moto",
