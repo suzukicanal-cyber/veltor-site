@@ -1,5 +1,419 @@
 [
  {
+  "id": 13545,
+  "slug": "yamaha-mt-09-sp-2023-13545",
+  "type": "moto",
+  "brand": "Yamaha",
+  "model": "MT-09",
+  "name": "Yamaha MT-09 SP",
+  "raw": "Yamaha MT-09 SP",
+  "year": 2023,
+  "km": 13000,
+  "volume": "890 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1210000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-16T13:24:07+00:00",
+  "features": [
+   "Подогрев рукояток Yamaha",
+   "Оригинальные накладки бака и коленей",
+   "DC-розетка"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Yamaha MT-09 SP с большим количеством дополнительного оборудования. Установлены оригинальный демпфер Yamaha Performance Damper, подогрев рукояток Yamaha (10 уровней), оригинальные накладки бака и коленей, DC-розетка, сиденье Accelando Ultra Grip, задние подножки Gilles Tooling, двухканальный видеорегистратор MVR G1, слайдеры Daytona и Rev’it Korea, ветровое стекло, защита фары и крыльчатка Wellerwolf, балансиры руля Daegu Gongdol, боковые зеркала, защита радиатора и двигателя. Установлены шины Michelin Power GP2 с заявленным большим остатком ресурса. В комплекте один красный и два чёрных ключа. Масло менялось каждые 2’000 km, датчик TPS заменён. Технический осмотр пройден 26.02.2026. Есть небольшая вмятина на баке после падения, обработанная подкраской. Продавец допускает торг."
+   }
+  ],
+  "photos": [
+   "catalog/13545/1.jpg",
+   "catalog/13545/2.jpg",
+   "catalog/13545/3.jpg",
+   "catalog/13545/4.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13545",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13539,
+  "slug": "bmw-s-1000-rr-m-package-2023-13539",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "name": "BMW S 1000 RR M Package",
+  "raw": "BMW S1000RR M Package",
+  "year": 2023,
+  "km": 1742,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2102000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-16T13:19:39+00:00",
+  "features": [
+   "Комплектация M Package",
+   "Защитные крышки двигателя GB Racing",
+   "Защита Gilles Tooling"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "BMW S1000RR в практически новом состоянии. Комплектация M Package. Установлены дополнительные оригинальные компоненты: электронная ручка газа Jetprime, защитные крышки двигателя GB Racing, защита Gilles Tooling, слайдеры рамы Gilles Tooling, M-рычаги, M-сиденье, M-подножки. Выхлоп Ixil MK1B Black Slash Cut,"
+   },
+   {
+    "k": "li",
+    "t": "Карбоновый нижний обтекатель (Belly Pan)"
+   }
+  ],
+  "photos": [
+   "catalog/13539/1.jpg",
+   "catalog/13539/2.jpg",
+   "catalog/13539/3.jpg",
+   "catalog/13539/4.jpg",
+   "catalog/13539/5.jpg",
+   "catalog/13539/6.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13539",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13533,
+  "slug": "bmw-s-1000-rr-m-package-2025-13533",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "name": "BMW S 1000 RR M Package",
+  "raw": "BMW S1000RR M Package",
+  "year": 2025,
+  "km": 6824,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2265000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-16T13:13:29+00:00",
+  "features": [
+   "Заводской пакет M Package",
+   "Кованые диски"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "BMW S1000RR в белом цвете, заводской пакет M Package, кованые диски. Установлена выхлопная система Full Slip и карбоновые детали."
+   }
+  ],
+  "photos": [
+   "catalog/13533/1.jpg",
+   "catalog/13533/2.jpg",
+   "catalog/13533/3.jpg",
+   "catalog/13533/4.jpg",
+   "catalog/13533/5.jpg",
+   "catalog/13533/6.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13533",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13527,
+  "slug": "ktm-1390-super-duke-r-evo-2024-13527",
+  "type": "moto",
+  "brand": "KTM",
+  "model": "1390 Super Duke R EVO",
+  "name": "KTM 1390 Super Duke R EVO",
+  "raw": "KTM 1390 Super Duke R EVO",
+  "year": 2024,
+  "km": 6260,
+  "volume": "1300 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2646000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-16T12:22:08+00:00",
+  "features": [
+   "Двигатель 1300 cc",
+   "Чёрный цвет",
+   "Без ДТП и падений"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "KTM 1390 Super Duke R EVO, двигатель 1300 cc. Чёрный цвет, без ДТП и падений. Выпуск — февраль 2026 года Установлены дополнительные опции: 17-дюймовые кованые колёса Corsacorta, слайдер сцепления, задний шток — задние регулируемые подножки), Austin Racing RS22 (замена выхлопной системы), защита двигателя и осевые слайдеры. Все технические жидкости заменены, проведена полная диагностика со сканированием в официальном дилерском центре KTM в Пусане."
+   }
+  ],
+  "photos": [
+   "catalog/13527/1.jpg",
+   "catalog/13527/2.jpg",
+   "catalog/13527/3.jpg",
+   "catalog/13527/4.jpg",
+   "catalog/13527/5.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13527",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13519,
+  "slug": "harley-davidson-road-king-special-2017-13519",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Road King Special",
+  "name": "Harley-Davidson Road King Special",
+  "raw": "Harley-Davidson Road King Special",
+  "year": 2017,
+  "km": 3600,
+  "volume": "1745 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2034000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-16T12:17:59+00:00",
+  "features": [
+   "Без ДТП и падений",
+   "Один владелец с момента покупки",
+   "Без смены собственника"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Harley-Davidson Road King Special с двигателем Milwaukee-Eight 107 (1745 cc). Без ДТП и падений, один владелец с момента покупки, без смены собственника."
+   },
+   {
+    "k": "p",
+    "t": "Шины, тормозные колодки и остальные расходники в хорошем состоянии. Заменены три вида технических жидкостей на пробеге 3’593 km, установлен новый аккумулятор. Чистый мотоцикл с небольшим пробегом."
+   }
+  ],
+  "photos": [
+   "catalog/13519/1.jpg",
+   "catalog/13519/2.jpg",
+   "catalog/13519/3.jpg",
+   "catalog/13519/4.jpg",
+   "catalog/13519/5.jpg",
+   "catalog/13519/6.jpg",
+   "catalog/13519/7.jpg",
+   "catalog/13519/8.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13519",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13513,
+  "slug": "bmw-s-1000-rr-2023-13513",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "name": "BMW S 1000 RR",
+  "raw": "BMW S1000RR",
+  "year": 2023,
+  "km": 19932,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1797000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-16T05:10:10+00:00",
+  "features": [
+   "Двигатель",
+   "Аккуратный внешний вид",
+   "Небольшой пробег"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "BMW S1000RR в белой расцветке. Двигатель, коробка передач и управляемость в отличном состоянии (A-grade по заявлению продавца). Аккуратный внешний вид, небольшой пробег. Установлены дополнительные компоненты: двухканальный видеорегистратор, регулируемые задние подножки (Backstep), выхлопная система Akrapovič, комплект карбоновых элементов, ветровое стекло и другой тюнинг."
+   }
+  ],
+  "photos": [
+   "catalog/13513/1.jpg",
+   "catalog/13513/2.jpg",
+   "catalog/13513/3.jpg",
+   "catalog/13513/4.jpg",
+   "catalog/13513/5.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13513",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13503,
+  "slug": "kawasaki-z900-2022-13503",
+  "type": "moto",
+  "brand": "Kawasaki",
+  "model": "Z900",
+  "name": "Kawasaki Z900",
+  "raw": "Kawasaki Z900",
+  "year": 2022,
+  "km": 3700,
+  "volume": "948 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1142000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-16T04:08:19+00:00",
+  "features": [
+   "Чёрно-зелёный",
+   "Без ДТП",
+   "Состояние почти нового"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Чёрно-зелёный, пробег 3 700 км (реальный), без ДТП, состояние почти нового"
+   },
+   {
+    "k": "p",
+    "t": "Слип-он Akrapovič (узаконен), дуги Hepco & Becker, длинное тонированное стекло, крепление RAM для телефона, видеорегистратор Gnet на 2 камеры."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13503/1.jpg",
+   "catalog/13503/2.jpg",
+   "catalog/13503/3.jpg",
+   "catalog/13503/4.jpg",
+   "catalog/13503/5.jpg",
+   "catalog/13503/6.jpg",
+   "catalog/13503/7.jpg",
+   "catalog/13503/8.jpg",
+   "catalog/13503/9.jpg",
+   "catalog/13503/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13503",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13493,
+  "slug": "kawasaki-z900-2021-13493",
+  "type": "moto",
+  "brand": "Kawasaki",
+  "model": "Z900",
+  "name": "Kawasaki Z900",
+  "raw": "Kawasaki Z900",
+  "year": 2021,
+  "km": 8440,
+  "volume": "948 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 966000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-16T04:05:11+00:00",
+  "features": [
+   "Чёрный с красной рамой и дисками",
+   "Без ДТП",
+   "Длинное стекло"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Чёрный с красной рамой и дисками, пробег 8 440 км, без ДТП"
+   },
+   {
+    "k": "p",
+    "t": "Длинное стекло, дуги, слайдеры, держатель телефона с беспроводной зарядкой, зеркала, наклейка на бак, тюнинговые подножки."
+   },
+   {
+    "k": "li",
+    "t": "Обслужен, расходники с запасом, мотор без посторонних звуков"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13493/1.jpg",
+   "catalog/13493/2.jpg",
+   "catalog/13493/3.jpg",
+   "catalog/13493/4.jpg",
+   "catalog/13493/5.jpg",
+   "catalog/13493/6.jpg",
+   "catalog/13493/7.jpg",
+   "catalog/13493/8.jpg",
+   "catalog/13493/9.jpg",
+   "catalog/13493/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13493",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13483,
+  "slug": "kawasaki-z900-se-2022-13483",
+  "type": "moto",
+  "brand": "Kawasaki",
+  "model": "Z900",
+  "name": "Kawasaki Z900 SE",
+  "raw": "Kawasaki Z900 SE",
+  "year": 2022,
+  "km": 13064,
+  "volume": "948 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1092000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-16T03:36:38+00:00",
+  "features": [
+   "Тормоза Brembo",
+   "Чёрно-зелёный",
+   "Без ДТП"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Версия SE: подвеска Öhlins спереди и сзади, тормоза Brembo. Чёрно-зелёный, пробег 13 064 км, без ДТП."
+   },
+   {
+    "k": "p",
+    "t": "Цветная приборка TFT с ездовыми режимами и связью со смартфоном. Дуги Hepco & Becker, держатель телефона."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/13483/1.jpg",
+   "catalog/13483/2.jpg",
+   "catalog/13483/3.jpg",
+   "catalog/13483/4.jpg",
+   "catalog/13483/5.jpg",
+   "catalog/13483/6.jpg",
+   "catalog/13483/7.jpg",
+   "catalog/13483/8.jpg",
+   "catalog/13483/9.jpg",
+   "catalog/13483/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13483",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 13472,
   "slug": "audi-q3-35-tdi-2023-13472",
   "type": "car",
@@ -569,7 +983,7 @@
   "slug": "harley-davidson-road-glide-black-2026-13430",
   "type": "moto",
   "brand": "Harley-Davidson",
-  "model": "Road Glide",
+  "model": "Road Glide Black",
   "name": "Harley-Davidson Road Glide Black",
   "raw": "Harley-Davidson Road Glide Black",
   "year": 2026,
@@ -7532,49 +7946,6 @@
   "hdv": 2
  },
  {
-  "id": 12584,
-  "slug": "bmw-s-1000-rr-2023-12584",
-  "type": "moto",
-  "brand": "BMW",
-  "model": "S 1000 RR",
-  "name": "BMW S 1000 RR",
-  "raw": "BMW S1000RR",
-  "year": 2023,
-  "km": 19932,
-  "volume": "1000 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1640000,
-  "priceLabel": "под ключ",
-  "date": "2026-12-07T12:32:04+00:00",
-  "features": [
-   "Двигатель 1000 cc",
-   "Регулируемые подножки",
-   "Выхлопная система Akrapovič"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "BMW S1000RR в белом цвете, двигатель 1000 cc. Установлено дополнительное оборудование: двухканальный видеорегистратор, регулируемые подножки (Backstep), выхлопная система Akrapovič, комплект карбоновых деталей Fullsix и дополнительный тюнинг. Двигатель, коробка передач и управляемость в отличном состоянии (категория A). Колёса в хорошем состоянии."
-   }
-  ],
-  "photos": [
-   "catalog/12584/1.jpg",
-   "catalog/12584/2.jpg",
-   "catalog/12584/3.jpg",
-   "catalog/12584/4.jpg",
-   "catalog/12584/5.jpg",
-   "catalog/12584/6.jpg",
-   "catalog/12584/7.jpg",
-   "catalog/12584/8.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/12584",
-  "parser": 3,
-  "hd": true,
-  "hdv": 2
- },
- {
   "id": 12578,
   "slug": "honda-gold-wing-dct-tour-airbag-2024-12578",
   "type": "moto",
@@ -14521,47 +14892,6 @@
    "catalog/11802/10.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/11802",
-  "parser": 3,
-  "hd": true,
-  "hdv": 2
- },
- {
-  "id": 11796,
-  "slug": "kawasaki-z900-abs-2022-11796",
-  "type": "moto",
-  "brand": "Kawasaki",
-  "model": "Z900",
-  "name": "Kawasaki Z900 ABS",
-  "raw": "Kawasaki Z900 ABS",
-  "year": 2022,
-  "km": 3700,
-  "volume": "948 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1168000,
-  "priceLabel": "под ключ",
-  "date": "2026-12-02T01:29:36+00:00",
-  "features": [
-   "Без ДТП по документам",
-   "Тонированный ветровой экран",
-   "Небольшой пробег"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "Чёрный цвет с яркими лаймовыми акцентами. Без ДТП по документам. Установлен оригинальный слип-он выхлоп Akrapovič (установка завершена). Дополнительное оборудование: оригинальный двухканальный видеорегистратор JINET спереди и сзади, оригинальная защита двигателя Hepco & Becker, оригинальный держатель смартфона RAM Mount, тонированный ветровой экран, оригинальные заводские элементы Kawasaki. Небольшой пробег, отличное состояние, ухоженный мотоцикл. Возможен торг."
-   }
-  ],
-  "photos": [
-   "catalog/11796/1.jpg",
-   "catalog/11796/2.jpg",
-   "catalog/11796/3.jpg",
-   "catalog/11796/4.jpg",
-   "catalog/11796/5.jpg",
-   "catalog/11796/6.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/11796",
   "parser": 3,
   "hd": true,
   "hdv": 2
@@ -25590,51 +25920,6 @@
   "hdv": 2
  },
  {
-  "id": 10083,
-  "slug": "bmw-s-1000-rr-m-package-2023-10083",
-  "type": "moto",
-  "brand": "BMW",
-  "model": "S 1000 RR",
-  "name": "BMW S 1000 RR M Package",
-  "raw": "BMW S1000RR M Package",
-  "year": 2023,
-  "km": 1742,
-  "volume": "999 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 2145000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-21T10:37:24+00:00",
-  "features": [
-   "Очень маленький пробег",
-   "Состояние близкое к новому",
-   "Без ДТП"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "BMW S1000RR в комплектации M Package. Мотоцикл приобретён и выдан в 2024 году. Очень маленький пробег, состояние близкое к новому. Без ДТП, падений и скользящих повреждений. Продавец заявляет об отсутствии дефектов. Установлены оригинальные аксессуары: электронная ручка газа Jetprime, защитные крышки двигателя GB Racing, компоненты Gilles Tooling, M-рычаги, M-сиденье, M-подножки, слайдеры рамы, карбоновый нижний обтекатель. Выхлоп Ixil MK1B Black Slash Cut, Замена моторного масла проводилась 3 раза."
-   },
-   {
-    "k": "li",
-    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
-   }
-  ],
-  "photos": [
-   "catalog/10083/1.jpg",
-   "catalog/10083/2.jpg",
-   "catalog/10083/3.jpg",
-   "catalog/10083/4.jpg",
-   "catalog/10083/5.jpg",
-   "catalog/10083/6.jpg",
-   "catalog/10083/7.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/10083",
-  "parser": 3,
-  "orig": true
- },
- {
   "id": 10075,
   "slug": "bmw-r-1300-gs-trophy-2026-10075",
   "type": "moto",
@@ -25765,46 +26050,6 @@
    "catalog/10062/4.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/10062",
-  "parser": 3,
-  "orig": true
- },
- {
-  "id": 10059,
-  "slug": "bmw-s-1000-rr-2023-10059",
-  "type": "moto",
-  "brand": "BMW",
-  "model": "S 1000 RR",
-  "name": "BMW S 1000 RR",
-  "raw": "BMW S1000RR",
-  "year": 2023,
-  "km": 1742,
-  "volume": "999 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 2158000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-21T06:50:05+00:00",
-  "features": [
-   "Байк в состоянии нового",
-   "Без ДТП и без слайдов",
-   "Других дефектов нет"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "BMW S1000RR 2023 модельного года, поставлен на учёт в 2024 году. Байк в состоянии нового, пробег всего 1 742 km. Без ДТП и без слайдов. Других дефектов нет, байк просто немного запылился. Тюнинг: ручка газа Jetprime с электронным газом, оригинальные крышки двигателя GB Racing, защита рычага тормоза Gilles Tooling, болты-крючки Gilles Tooling, слайдеры на раму Gilles, рычаги M слева и справа, сиденье M, подножки M, глушитель Ixil MK1B Black slash-cut (официально зарегистрирован), карбоновый нижний обтекатель"
-   },
-   {
-    "k": "li",
-    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
-   }
-  ],
-  "photos": [
-   "catalog/10059/1.jpg",
-   "catalog/10059/2.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/10059",
   "parser": 3,
   "orig": true
  },
