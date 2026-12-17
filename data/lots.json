@@ -1,5 +1,121 @@
 [
  {
+  "id": 13560,
+  "slug": "bmw-s-1000-rr-m-package-2022-13560",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "name": "BMW S 1000 RR M Package",
+  "raw": "BMW S1000RR M Package",
+  "year": 2022,
+  "km": 14000,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1525000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-17T09:53:55+00:00",
+  "features": [
+   "Комплектация M Package"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "BMW S1000RR в заводской гоночной раскраске BMW M. Комплектация M Package. Первый учёт — 2022 год"
+   }
+  ],
+  "photos": [
+   "catalog/13560/1.jpg",
+   "catalog/13560/2.jpg",
+   "catalog/13560/3.jpg",
+   "catalog/13560/4.jpg",
+   "catalog/13560/5.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13560",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13554,
+  "slug": "bmw-s-1000-rr-race-pack-2023-13554",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "name": "BMW S 1000 RR Race Pack",
+  "raw": "BMW S1000RR Race Pack",
+  "year": 2023,
+  "km": 9758,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1797000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-17T09:50:45+00:00",
+  "features": [
+   "Комплектация Race Pack",
+   "Штатный глушитель Akrapovič",
+   "Один владелец до текущего собственника"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "BMW S1000RR в заводском красном цвете, комплектация Race Pack. Штатный глушитель Akrapovič. Один владелец до текущего собственника, приобретён им в сентябре 2026 года с пробегом 4’100 km. Полностью без ДТП, падений и скользящих повреждений. В сентябре 2026 года пройдено ТО у официального дилера BMW: заменены моторное масло и тормозная жидкость. На 7’900 km заменён водяной насос в сборе на новый, одновременно установлены новые шины Michelin Power GP2. На 9’000 km заменено моторное масло. Установлены карбоновые крышки рамы Fullsix, задние подножки Lightech, слайдеры осей, защита двигателя, радиатора и масляного радиатора, крышка тормозного цилиндра Lightech, накладки Stompgrip, расширитель боковой подставки XRT, SP Connect и двухканальный видеорегистратор с GPS. Нижний обтекатель перекрашен. Мотоцикл хранился в подземном паркинге, заправлялся качественным топливом."
+   }
+  ],
+  "photos": [
+   "catalog/13554/1.jpg",
+   "catalog/13554/2.jpg",
+   "catalog/13554/3.jpg",
+   "catalog/13554/4.jpg",
+   "catalog/13554/5.jpg",
+   "catalog/13554/6.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13554",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13550,
+  "slug": "bmw-r-ninet-urban-gs-2021-13550",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "R nineT",
+  "name": "BMW R nineT Urban GS",
+  "raw": "BMW R nineT Urban GS",
+  "year": 2021,
+  "km": 4200,
+  "volume": "1170 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1204000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-17T03:15:26+00:00",
+  "features": [
+   "Двигатель 1170 см³"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "BMW R nineT Urban GS. Двигатель 1170 см³. Продавец заявляет отсутствие страховых ДТП и серьёзных повреждений"
+   }
+  ],
+  "photos": [
+   "catalog/13550/1.jpg",
+   "catalog/13550/2.jpg",
+   "catalog/13550/3.jpg",
+   "catalog/13550/4.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13550",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 13545,
   "slug": "yamaha-mt-09-sp-2023-13545",
   "type": "moto",
@@ -20621,49 +20737,6 @@
    "catalog/10885/9.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/10885",
-  "parser": 3,
-  "orig": true
- },
- {
-  "id": 10874,
-  "slug": "bmw-s-1000-rr-m-package-2022-10874",
-  "type": "moto",
-  "brand": "BMW",
-  "model": "S 1000 RR",
-  "name": "BMW S 1000 RR M Package",
-  "raw": "BMW S1000RR M Package",
-  "year": 2022,
-  "km": 14000,
-  "volume": "999 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1521000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-24T10:53:30+00:00",
-  "features": [
-   "Из тюнинга: защита двигателя GB Racing",
-   "Слип-он глушитель Akrapovic",
-   "Рычаги M"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "BMW S1000RR 2022 года в комплектации M Package. Из тюнинга: защита двигателя GB Racing, слип-он глушитель Akrapovic, рычаги M, подножки (рейсеты), передний и задний видеорегистраторы, слайдеры рамы Gilles. Был лёгкий занос с падением на правый бок. Мотоцикл уже снят с учёта, документы готовы к оформлению"
-   },
-   {
-    "k": "li",
-    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
-   }
-  ],
-  "photos": [
-   "catalog/10874/1.jpg",
-   "catalog/10874/2.jpg",
-   "catalog/10874/3.jpg",
-   "catalog/10874/4.jpg",
-   "catalog/10874/5.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/10874",
   "parser": 3,
   "orig": true
  },
