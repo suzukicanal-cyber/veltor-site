@@ -1,5 +1,215 @@
 [
  {
+  "id": 13663,
+  "slug": "bmw-s-1000-r-2024-13663",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 R",
+  "name": "BMW S 1000 R",
+  "raw": "BMW S1000R",
+  "year": 2024,
+  "km": 17239,
+  "volume": "999 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1675000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-19T07:19:03+00:00",
+  "features": [
+   "Без аварий",
+   "Без падений на ходу и на месте"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "BMW S1000R 2024 года с пробегом 17’239 км. Без аварий, без падений на ходу и на месте"
+   }
+  ],
+  "photos": [
+   "catalog/13663/1.jpg",
+   "catalog/13663/2.jpg",
+   "catalog/13663/3.jpg",
+   "catalog/13663/4.jpg",
+   "catalog/13663/5.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13663",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13657,
+  "slug": "bmw-r-1250-rt-2022-13657",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "R 1250 RT",
+  "name": "BMW R 1250 RT",
+  "raw": "BMW R1250RT",
+  "year": 2022,
+  "km": 648,
+  "volume": null,
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2150000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-19T06:21:04+00:00",
+  "features": [
+   "Без ДТП",
+   "Золотые тормозные суппорты Brembo",
+   "Колёса Classic"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Белый BMW R1250RT в эксклюзивном исполнении Option 719. Без ДТП. Богатая заводская комплектация: пакет Option 719 Classic, золотые тормозные суппорты Brembo, колёса Classic, коричневое сиденье с подогревом, декоративные элементы из фрезерованного алюминия. Установлен титановый выхлоп Akrapovič с карбоновыми элементами, выполнена легализация изменения конструкции. Дополнительно установлен держатель смартфона. Michelin Road 5 GT. Dynamic ESA, ABS Pro, Riding Modes Pro, адаптивная LED-оптика, ACC, Quickshifter Pro, Keyless Ride, подогрев рукояток и сидений, аудиосистема BMW 2.0, контроль давления в шинах RDC, центральный замок боковых кофров, электропривод регулировки ветрового стекла."
+   }
+  ],
+  "photos": [
+   "catalog/13657/1.jpg",
+   "catalog/13657/2.jpg",
+   "catalog/13657/3.jpg",
+   "catalog/13657/4.jpg",
+   "catalog/13657/5.jpg",
+   "catalog/13657/6.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13657",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13647,
+  "slug": "mv-agusta-brutale-1000rr-2024-13647",
+  "type": "moto",
+  "brand": "MV Agusta",
+  "model": "Brutale 1000RR",
+  "name": "MV Agusta Brutale 1000RR",
+  "raw": "MV Agusta Brutale 1000RR",
+  "year": 2024,
+  "km": 8000,
+  "volume": "998 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 3178000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-19T04:23:53+00:00",
+  "features": [
+   "Чёрный цвет",
+   "Редкий мотоцикл",
+   "Без аварий"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "MV Agusta Brutale 1000RR 2024 года, 998cc, чёрный цвет. Редкий мотоцикл, который даже в Корее почти не встретить. Без аварий. Электронная подвеска Öhlins, карбоновые детали. Установлен глушитель Arrow из линейки MV Agusta Performance, катализатор удалён, изменения официально оформлены в Корее. Это слип-он, но звучит как полный выхлоп. Тюнинг: главный тормозной цилиндр Brembo 17RCS, подножки CNC, ступица и гайка задней звезды CNC, комплект крышек бачков CNC, защита MV Agusta Rush, крепление для телефона Quad Lock. Цепь заменена на новую 3D. Где бы ни появился, все взгляды на нём"
+   }
+  ],
+  "photos": [
+   "catalog/13647/1.jpg",
+   "catalog/13647/2.jpg",
+   "catalog/13647/3.jpg",
+   "catalog/13647/4.jpg",
+   "catalog/13647/5.jpg",
+   "catalog/13647/6.jpg",
+   "catalog/13647/7.jpg",
+   "catalog/13647/8.jpg",
+   "catalog/13647/9.jpg",
+   "catalog/13647/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13647",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13639,
+  "slug": "ducati-scrambler-cafe-racer-2017-13639",
+  "type": "moto",
+  "brand": "Ducati",
+  "model": "Scrambler Cafe Racer",
+  "name": "Ducati Scrambler Cafe Racer",
+  "raw": "Ducati Scrambler Cafe Racer",
+  "year": 2017,
+  "km": 6948,
+  "volume": "800 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 832000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-19T04:17:01+00:00",
+  "features": [
+   "Чёрный кузов",
+   "Низкий руль в стиле кафе-рейсер",
+   "Зеркала на концах руля"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Ducati Scrambler Cafe Racer 2017 года, 800cc. Чёрный кузов, золотые диски и коричневое сиденье создают классический образ. Низкий руль в стиле кафе-рейсер, зеркала на концах руля, установлен двухканальный видеорегистратор. Без аварий. Мотоцикл прошёл полную проверку, расходники с большим остатком ресурса. Двигатель работает без посторонних шумов, на ходу ведёт себя ровно. Отличное состояние, можно сразу садиться и ехать"
+   }
+  ],
+  "photos": [
+   "catalog/13639/1.jpg",
+   "catalog/13639/2.jpg",
+   "catalog/13639/3.jpg",
+   "catalog/13639/4.jpg",
+   "catalog/13639/5.jpg",
+   "catalog/13639/6.jpg",
+   "catalog/13639/7.jpg",
+   "catalog/13639/8.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13639",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 13632,
+  "slug": "yamaha-mt-09-tracer-2021-13632",
+  "type": "moto",
+  "brand": "Yamaha",
+  "model": "MT-09",
+  "name": "Yamaha MT-09 Tracer",
+  "raw": "Yamaha MT-09 Tracer",
+  "year": 2021,
+  "km": 18193,
+  "volume": "890 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 919000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-19T04:13:54+00:00",
+  "features": [
+   "Светло-зелёный цвет",
+   "Без аварий",
+   "Оригинальная сумка на бак"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Yamaha MT-09 Tracer 2021 года, 890cc, светло-зелёный цвет. Один из лучших мотоциклов для дальних поездок. Без аварий. Установлено: держатель для телефона RAM Mount, оригинальная сумка на бак, оригинальный верхний кофр, накладка на боковую подножку, двухканальный видеорегистратор, оригинальный Performance Damper, противотуманные фары, защитные дуги двигателя с боковыми сумками, защита радиатора"
+   }
+  ],
+  "photos": [
+   "catalog/13632/1.jpg",
+   "catalog/13632/2.jpg",
+   "catalog/13632/3.jpg",
+   "catalog/13632/4.jpg",
+   "catalog/13632/5.jpg",
+   "catalog/13632/6.jpg",
+   "catalog/13632/7.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/13632",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 13625,
   "slug": "yamaha-yzf-r1-2022-13625",
   "type": "moto",
@@ -39382,94 +39592,6 @@
    "catalog/8868/4.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/8868",
-  "parser": 3,
-  "orig": true,
-  "hd": true,
-  "hdv": 2
- },
- {
-  "id": 8864,
-  "slug": "yamaha-tracer-9-2021-8864",
-  "type": "moto",
-  "brand": "Yamaha",
-  "model": "Tracer 9",
-  "name": "Yamaha Tracer 9",
-  "raw": "Yamaha Tracer 9",
-  "year": 2021,
-  "km": 18193,
-  "volume": "890 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 920000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-05T00:34:57+00:00",
-  "features": [
-   "Двигатель 890 cc",
-   "Туристический мотоцикл Yamaha Tracer 9",
-   "Оригинальный топкейс Yamaha"
-  ],
-  "body": [
-   {
-    "k": "li",
-    "t": "Двигатель 890 cc"
-   },
-   {
-    "k": "li",
-    "t": "Туристический мотоцикл Yamaha Tracer 9"
-   },
-   {
-    "k": "li",
-    "t": "Оригинальный топкейс Yamaha"
-   },
-   {
-    "k": "li",
-    "t": "Оригинальный топливный бак"
-   },
-   {
-    "k": "li",
-    "t": "Боковая подставка с увеличенной площадкой"
-   },
-   {
-    "k": "li",
-    "t": "Держатель телефона RAM Mount"
-   },
-   {
-    "k": "li",
-    "t": "Двухканальный Black Box"
-   },
-   {
-    "k": "li",
-    "t": "Оригинальный демпфер рулевого управления"
-   },
-   {
-    "k": "li",
-    "t": "Защита двигателя"
-   },
-   {
-    "k": "li",
-    "t": "Боковые защитные элементы двигателя"
-   },
-   {
-    "k": "li",
-    "t": "Защита радиатора"
-   },
-   {
-    "k": "li",
-    "t": "Дополнительные туристические аксессуары"
-   },
-   {
-    "k": "li",
-    "t": "Без ДТП"
-   }
-  ],
-  "photos": [
-   "catalog/8864/1.jpg",
-   "catalog/8864/2.jpg",
-   "catalog/8864/3.jpg",
-   "catalog/8864/4.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/8864",
   "parser": 3,
   "orig": true,
   "hd": true,
