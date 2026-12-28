@@ -1,5 +1,416 @@
 [
  {
+  "id": 14381,
+  "slug": "bmw-m-1000-xr-2026-14381",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "M 1000 XR",
+  "name": "BMW M 1000 XR",
+  "raw": "BMW M1000XR",
+  "year": 2026,
+  "km": 3450,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2270000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T05:34:44+00:00",
+  "features": [
+   "Без ДТП"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "BMW M1000XR в эффектной заводской расцветке M Motorsport. Объём двигателя 1000 cc. Практически новый мотоцикл с небольшим пробегом. Без ДТП"
+   }
+  ],
+  "photos": [
+   "catalog/14381/1.jpg",
+   "catalog/14381/2.jpg",
+   "catalog/14381/3.jpg",
+   "catalog/14381/4.jpg",
+   "catalog/14381/5.jpg",
+   "catalog/14381/6.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14381",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14371,
+  "slug": "harley-davidson-fat-bob-114-2023-14371",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Fat Bob 114",
+  "name": "Harley-Davidson Fat Bob 114",
+  "raw": "Harley-Davidson Fat Bob 114",
+  "year": 2023,
+  "km": 3647,
+  "volume": "1868 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1914000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T03:50:17+00:00",
+  "features": [
+   "Чёрный",
+   "Салон провёл полную проверку мотоцикла",
+   "Тюнинг: выхлоп S&S"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Чёрный, пробег всего 3 647 км. Без ДТП,состояние почти нового — со слов продавца. Салон провёл полную проверку мотоцикла."
+   },
+   {
+    "k": "p",
+    "t": "Тюнинг: выхлоп S&S, руль, кастомное сиденье, накладка на бак, переделанное заднее крыло, подножки, боковая сумка, защитные дуги, противотуманки, видеорегистратор на 2 камеры."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/14371/1.jpg",
+   "catalog/14371/2.jpg",
+   "catalog/14371/3.jpg",
+   "catalog/14371/4.jpg",
+   "catalog/14371/5.jpg",
+   "catalog/14371/6.jpg",
+   "catalog/14371/7.jpg",
+   "catalog/14371/8.jpg",
+   "catalog/14371/9.jpg",
+   "catalog/14371/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14371",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14361,
+  "slug": "harley-davidson-road-glide-2015-14361",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Road Glide",
+  "name": "Harley-Davidson Road Glide",
+  "raw": "Harley-Davidson Road Glide",
+  "year": 2015,
+  "km": 16299,
+  "volume": "1900 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1594000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T03:49:30+00:00",
+  "features": [
+   "Один владелец",
+   "Куплен новым",
+   "Без ДТП"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Один владелец, куплен новым. Без ДТП, падений и «слайдов» — со слов продавца. Заменены все масла, тормозная жидкость и аккумулятор."
+   },
+   {
+    "k": "p",
+    "t": "Допы: оригинальный кофр Tour-Pak и сиденье пассажира с подлокотниками, выхлоп Freedom, ветровое стекло, противотуманки, защита ног, подножки на дугах, видеорегистратор на 2 камеры. По словам продавца, в тюнинг вложено более 10 млн ₩."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/14361/1.jpg",
+   "catalog/14361/2.jpg",
+   "catalog/14361/3.jpg",
+   "catalog/14361/4.jpg",
+   "catalog/14361/5.jpg",
+   "catalog/14361/6.jpg",
+   "catalog/14361/7.jpg",
+   "catalog/14361/8.jpg",
+   "catalog/14361/9.jpg",
+   "catalog/14361/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14361",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14352,
+  "slug": "suzuki-gsx-s1000gt-2023-14352",
+  "type": "moto",
+  "brand": "Suzuki",
+  "model": "GSX-S1000GT",
+  "name": "Suzuki GSX-S1000GT",
+  "raw": "Suzuki GSX-S1000GT",
+  "year": 2023,
+  "km": 18000,
+  "volume": "999 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1072000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T03:48:46+00:00",
+  "features": [
+   "Масло заменено на 16 000 км",
+   "Высокое стекло",
+   "Слайдеры XRT"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Первый владелец обслуживал байк у дилера Suzuki, масло заменено на 16 000 км"
+   },
+   {
+    "k": "p",
+    "t": "Туринговый комплект: кофр Shad и боковые кофры, высокое стекло, слайдеры XRT, видеорегистратор на 2 камеры, держатель телефона, USB. Родное стекло и новая пассажирская ручка в комплекте."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/14352/1.jpg",
+   "catalog/14352/2.jpg",
+   "catalog/14352/3.jpg",
+   "catalog/14352/4.jpg",
+   "catalog/14352/5.jpg",
+   "catalog/14352/6.jpg",
+   "catalog/14352/7.jpg",
+   "catalog/14352/8.jpg",
+   "catalog/14352/9.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14352",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14342,
+  "slug": "ducati-panigale-v4-s-2024-14342",
+  "type": "moto",
+  "brand": "Ducati",
+  "model": "Panigale V4 S",
+  "name": "Ducati Panigale V4 S",
+  "raw": "Ducati Panigale V4 S",
+  "year": 2024,
+  "km": 8500,
+  "volume": null,
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2553000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T03:47:56+00:00",
+  "features": [
+   "Первый мотоцикл владельца",
+   "Ездил аккуратно",
+   "Допы: ветровое стекло"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Первый мотоцикл владельца, ездил аккуратно"
+   },
+   {
+    "k": "li",
+    "t": "Обслуживание: заменены моторное масло и фильтр"
+   },
+   {
+    "k": "li",
+    "t": "Допы: ветровое стекло, слайдеры рамы и вилки, видеорегистратор, держатель телефона, USB-зарядка"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/14342/1.jpg",
+   "catalog/14342/2.jpg",
+   "catalog/14342/3.jpg",
+   "catalog/14342/4.jpg",
+   "catalog/14342/5.jpg",
+   "catalog/14342/6.jpg",
+   "catalog/14342/7.jpg",
+   "catalog/14342/8.jpg",
+   "catalog/14342/9.jpg",
+   "catalog/14342/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14342",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14334,
+  "slug": "harley-davidson-sportster-s-2022-14334",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Sportster S",
+  "name": "Harley-Davidson Sportster S",
+  "raw": "Harley-Davidson Sportster S",
+  "year": 2022,
+  "km": 14149,
+  "volume": "1252 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1072000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T03:46:57+00:00",
+  "features": [
+   "Без ДТП",
+   "Падений и «слайдов» — со слов продавца",
+   "Есть мелкие бытовые царапины"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Без ДТП, падений и «слайдов» — со слов продавца, есть мелкие бытовые царапины. Подножки переставлены в среднее положение — посадка удобнее, седло низкое."
+   },
+   {
+    "k": "p",
+    "t": "Обслуживание: в октябре 2026 по отзывной кампании заменена вилка, заменены все масла и тормозные колодки, в ноябре — новая передняя шина."
+   },
+   {
+    "k": "li",
+    "t": "Допы: подогрев ручек, защитные дуги, боковая сумка, видеорегистратор, держатель телефона с зарядкой"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/14334/1.jpg",
+   "catalog/14334/2.jpg",
+   "catalog/14334/3.jpg",
+   "catalog/14334/4.jpg",
+   "catalog/14334/5.jpg",
+   "catalog/14334/6.jpg",
+   "catalog/14334/7.jpg",
+   "catalog/14334/8.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14334",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14324,
+  "slug": "kawasaki-ninja-zx-6r-2024-14324",
+  "type": "moto",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-6R",
+  "name": "Kawasaki Ninja ZX-6R",
+  "raw": "Kawasaki Ninja ZX-6R",
+  "year": 2024,
+  "km": 4039,
+  "volume": null,
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1333000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T03:46:08+00:00",
+  "features": [
+   "Один владелец",
+   "Без ДТП",
+   "Падений и «слайдов» — со слов продавца"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Один владелец, без ДТП, падений и «слайдов» — со слов продавца. Двигатель и рама ровные, руль не бьёт и не уводит, электроника исправна. Все жидкости заменены."
+   },
+   {
+    "k": "p",
+    "t": "Тюнинг: полный выхлоп Akrapovič, зеркала Rizoma, рулевой демпфер, защита рычагов Lightech, слайдеры вилки и маятника Evotech, видеорегистратор на 2 камеры. Родные детали в комплекте"
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/14324/1.jpg",
+   "catalog/14324/2.jpg",
+   "catalog/14324/3.jpg",
+   "catalog/14324/4.jpg",
+   "catalog/14324/5.jpg",
+   "catalog/14324/6.jpg",
+   "catalog/14324/7.jpg",
+   "catalog/14324/8.jpg",
+   "catalog/14324/9.jpg",
+   "catalog/14324/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14324",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14314,
+  "slug": "bmw-r-1250-gs-normal-2021-14314",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "R 1250 GS",
+  "name": "BMW R 1250 GS Normal",
+  "raw": "BMW R1250GS Normal",
+  "year": 2021,
+  "km": 14000,
+  "volume": "1250 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1449000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T01:27:01+00:00",
+  "features": [
+   "Шины почти новые",
+   "Моторное масло",
+   "Фильтр"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Шины почти новые, моторное масло, фильтр, трансмиссионное масло, аккумулятор и тормозная жидкость были заменены на 13 000."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/14314/1.jpg",
+   "catalog/14314/2.jpg",
+   "catalog/14314/3.jpg",
+   "catalog/14314/4.jpg",
+   "catalog/14314/5.jpg",
+   "catalog/14314/6.jpg",
+   "catalog/14314/7.jpg",
+   "catalog/14314/8.jpg",
+   "catalog/14314/9.jpg",
+   "catalog/14314/10.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14314",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 14306,
   "slug": "kawasaki-ninja-h2-sx-se-2022-14306",
   "type": "moto",
@@ -3125,47 +3536,6 @@
    "catalog/13955/5.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/13955",
-  "parser": 3,
-  "hd": true,
-  "hdv": 2
- },
- {
-  "id": 13949,
-  "slug": "kawasaki-ninja-zx-6r-2024-13949",
-  "type": "moto",
-  "brand": "Kawasaki",
-  "model": "Ninja ZX-6R",
-  "name": "Kawasaki Ninja ZX-6R",
-  "raw": "Kawasaki Ninja ZX-6R",
-  "year": 2024,
-  "km": 4000,
-  "volume": null,
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1412000,
-  "priceLabel": "под ключ",
-  "date": "2026-12-22T23:55:58+00:00",
-  "features": [
-   "Один владелец с момента покупки",
-   "Без ДТП",
-   "Двигатель и ходовая работают ровно"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "Kawasaki Ninja ZX-6R в чёрном цвете, один владелец с момента покупки, без ДТП. Мотоцикл в отличном техническом состоянии, двигатель и ходовая работают ровно, посторонних вибраций на высоких оборотах нет, электроника полностью исправна. Установлены двухканальный видеорегистратор, полный выхлоп Akrapovič, слайдеры вилки, защита рычагов Litech, слайдер маятника Evotech, зеркала Rizoma, рулевой демпфер, подставка для обслуживания и ветровое стекло. Оригинальные детали сохранены и передаются покупателю. Торг возможен."
-   }
-  ],
-  "photos": [
-   "catalog/13949/1.jpg",
-   "catalog/13949/2.jpg",
-   "catalog/13949/3.jpg",
-   "catalog/13949/4.jpg",
-   "catalog/13949/5.jpg",
-   "catalog/13949/6.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/13949",
   "parser": 3,
   "hd": true,
   "hdv": 2
@@ -38826,42 +39196,6 @@
   "orig": true
  },
  {
-  "id": 9351,
-  "slug": "bmw-m-1000-xr-2026-9351",
-  "type": "moto",
-  "brand": "BMW",
-  "model": "M 1000 XR",
-  "name": "BMW M 1000 XR",
-  "raw": "BMW M1000XR",
-  "year": 2026,
-  "km": 930,
-  "volume": "999 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 2804000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-12T12:50:20+00:00",
-  "features": [],
-  "body": [
-   {
-    "k": "p",
-    "t": "Новый BMW M1000XR 2026 года с пробегом всего 930 km. Мотоцикл в идеальном состоянии: без ДТП и даже без мелких царапин. По запросу можно установить дополнительные опции"
-   }
-  ],
-  "photos": [
-   "catalog/9351/1.jpg",
-   "catalog/9351/2.jpg",
-   "catalog/9351/3.jpg",
-   "catalog/9351/4.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/9351",
-  "parser": 3,
-  "orig": true,
-  "hd": true,
-  "hdv": 2
- },
- {
   "id": 9347,
   "slug": "kawasaki-versys-1000-se-2020-9347",
   "type": "moto",
@@ -43323,102 +43657,6 @@
    "catalog/8988/10.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/7/8988",
-  "parser": 3,
-  "orig": true,
-  "hd": true,
-  "hdv": 2
- },
- {
-  "id": 8984,
-  "slug": "harley-davidson-fat-bob-114-2023-8984",
-  "type": "moto",
-  "brand": "Harley-Davidson",
-  "model": "Fat Bob 114",
-  "name": "Harley-Davidson Fat Bob 114",
-  "raw": "Harley-Davidson Fat Bob 114",
-  "year": 2023,
-  "km": 3647,
-  "volume": "1868 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 2028000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-06T11:33:28+00:00",
-  "features": [
-   "Двигатель Milwaukee-Eight 114",
-   "Без ДТП",
-   "Номерной знак можно переоформить"
-  ],
-  "body": [
-   {
-    "k": "li",
-    "t": "Двигатель Milwaukee-Eight 114, объём 1868 cc"
-   },
-   {
-    "k": "li",
-    "t": "Цвет: чёрный"
-   },
-   {
-    "k": "li",
-    "t": "Без ДТП"
-   },
-   {
-    "k": "li",
-    "t": "Номерной знак можно переоформить"
-   },
-   {
-    "k": "li",
-    "t": "Двухканальный видеорегистратор"
-   },
-   {
-    "k": "li",
-    "t": "Дополнительное оснащение топливного бака"
-   },
-   {
-    "k": "li",
-    "t": "Боковая сумка"
-   },
-   {
-    "k": "li",
-    "t": "Руль"
-   },
-   {
-    "k": "li",
-    "t": "Защитные дуги двигателя"
-   },
-   {
-    "k": "li",
-    "t": "Выхлоп S&S"
-   },
-   {
-    "k": "li",
-    "t": "Противотуманные фары"
-   },
-   {
-    "k": "li",
-    "t": "Кастомное сиденье"
-   },
-   {
-    "k": "li",
-    "t": "Доработанное заднее крыло"
-   },
-   {
-    "k": "li",
-    "t": "Дополнительные кастомные детали и элементы управления"
-   },
-   {
-    "k": "li",
-    "t": "Мотоцикл продаётся в состоянии, соответствующем фотографиям"
-   }
-  ],
-  "photos": [
-   "catalog/8984/1.jpg",
-   "catalog/8984/2.jpg",
-   "catalog/8984/3.jpg",
-   "catalog/8984/4.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/8984",
   "parser": 3,
   "orig": true,
   "hd": true,
