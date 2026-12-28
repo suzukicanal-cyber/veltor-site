@@ -1,5 +1,174 @@
 [
  {
+  "id": 14403,
+  "slug": "yamaha-yzf-r1-2024-14403",
+  "type": "moto",
+  "brand": "Yamaha",
+  "model": "YZF-R1",
+  "name": "Yamaha YZF-R1",
+  "raw": "Yamaha YZF-R1",
+  "year": 2024,
+  "km": 8460,
+  "volume": "998 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1768000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T13:51:26+00:00",
+  "features": [
+   "Без ДТП и падений",
+   "Состояние как у нового",
+   "После этого не ездил"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Без ДТП и падений, состояние как у нового, хранился в подземном паркинге под чехлом, заправлялся только высокооктановым бензином. 14 декабря заменили масло Motul 7100 и масляный фильтр, после этого не ездил. Установлены прямоток Akrapovič slip-on, суппорты Accossato, тормозной рычаг и главный цилиндр Rizoma-типа от LighTech, бэкстеп Gilles Tooling, защита двигателя GB Racing, карбоновые винглеты, MRA-стекло, защита днища, брызговик, Techspec-наколенники и накладка на бак, двухканальный видеорегистратор Zenet, держатель телефона SP Connect."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/14403/1.jpg",
+   "catalog/14403/2.jpg",
+   "catalog/14403/3.jpg",
+   "catalog/14403/4.jpg",
+   "catalog/14403/5.jpg",
+   "catalog/14403/6.jpg",
+   "catalog/14403/7.jpg",
+   "catalog/14403/8.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14403",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14396,
+  "slug": "bmw-k-1600-b-2023-14396",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "K 1600 B",
+  "name": "BMW K 1600 B",
+  "raw": "BMW K1600B",
+  "year": 2023,
+  "km": 1837,
+  "volume": null,
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2188000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T13:48:46+00:00",
+  "features": [
+   "Состояние хорошее",
+   "Без падений и ДТП",
+   "Байк аккуратный и ухоженный"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Состояние хорошее, без падений и ДТП, байк аккуратный и ухоженный. Электрика и аудиосистема работают без проблем. Комплектация: боковые кофры, цветной TFT-дисплей, защитные дуги."
+   },
+   {
+    "k": "li",
+    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
+   }
+  ],
+  "photos": [
+   "catalog/14396/1.jpg",
+   "catalog/14396/2.jpg",
+   "catalog/14396/3.jpg",
+   "catalog/14396/4.jpg",
+   "catalog/14396/5.jpg",
+   "catalog/14396/6.jpg",
+   "catalog/14396/7.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14396",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14387,
+  "slug": "harley-davidson-sportster-s-2025-14387",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Sportster S",
+  "name": "Harley-Davidson Sportster S",
+  "raw": "Harley-Davidson Sportster S",
+  "year": 2025,
+  "km": 4602,
+  "volume": "1252 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1409000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-28T08:55:35+00:00",
+  "features": [
+   "Один владелец",
+   "Без ДТП и скользячек",
+   "Без серьёзных повреждений"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Один владелец. Без ДТП и скользячек. Есть лёгкое падение на левый бок на месте, без серьёзных повреждений. Практически новое состояние."
+   },
+   {
+    "k": "h",
+    "t": "Дополнительное оборудование"
+   },
+   {
+    "k": "li",
+    "t": "Держатель для телефона"
+   },
+   {
+    "k": "li",
+    "t": "Защита рамы"
+   },
+   {
+    "k": "li",
+    "t": "Установка CTEK"
+   },
+   {
+    "k": "li",
+    "t": "Расширитель боковой подножки"
+   },
+   {
+    "k": "li",
+    "t": "1 Smart Key и 2 обычных ключа"
+   },
+   {
+    "k": "li",
+    "t": "Сохранены документы и заводской комплект поставки"
+   },
+   {
+    "k": "li",
+    "t": "По документам 2025 модельный год, фактическая выдача — апрель 2026 года"
+   }
+  ],
+  "photos": [
+   "catalog/14387/1.jpg",
+   "catalog/14387/2.jpg",
+   "catalog/14387/3.jpg",
+   "catalog/14387/4.jpg",
+   "catalog/14387/5.jpg",
+   "catalog/14387/6.jpg",
+   "catalog/14387/7.jpg",
+   "catalog/14387/8.jpg",
+   "catalog/14387/9.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14387",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 14381,
   "slug": "bmw-m-1000-xr-2026-14381",
   "type": "moto",
@@ -366,7 +535,7 @@
   "slug": "bmw-r-1250-gs-normal-2021-14314",
   "type": "moto",
   "brand": "BMW",
-  "model": "R 1250 GS",
+  "model": "R 1250 GS Normal",
   "name": "BMW R 1250 GS Normal",
   "raw": "BMW R1250GS Normal",
   "year": 2021,
@@ -11719,67 +11888,6 @@
    "catalog/13038/10.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/13038",
-  "parser": 3,
-  "hd": true,
-  "hdv": 2
- },
- {
-  "id": 13028,
-  "slug": "harley-davidson-sportster-s-2025-13028",
-  "type": "moto",
-  "brand": "Harley-Davidson",
-  "model": "Sportster S",
-  "name": "Harley-Davidson Sportster S",
-  "raw": "Harley-Davidson Sportster S",
-  "year": 2025,
-  "km": 4602,
-  "volume": "1250 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1407000,
-  "priceLabel": "под ключ",
-  "date": "2026-12-10T09:50:10+00:00",
-  "features": [
-   "Один владелец с нового",
-   "Без ДТП и без слайдов",
-   "В остальном состояние как у нового"
-  ],
-  "body": [
-   {
-    "k": "p",
-    "t": "Один владелец с нового. По документам 2025 год, но выдан из салона в апреле 2026 — заводская гарантия до марта 2028."
-   },
-   {
-    "k": "p",
-    "t": "Без ДТП и без слайдов; было лёгкое падение на месте на левую сторону, в остальном состояние как у нового."
-   },
-   {
-    "k": "li",
-    "t": "ТО на 1600 км пройдено, купон на 8000 км остался"
-   },
-   {
-    "k": "p",
-    "t": "Держатель телефона, защитные дуги, обработка C-Tech, удлинитель боковой подножки. Смарт-ключ, 2 обычных ключа, книжка и заводская коробка."
-   },
-   {
-    "k": "li",
-    "t": "Купить мотоцикл из Южной Кореи 🇰🇷"
-   }
-  ],
-  "photos": [
-   "catalog/13028/1.jpg",
-   "catalog/13028/2.jpg",
-   "catalog/13028/3.jpg",
-   "catalog/13028/4.jpg",
-   "catalog/13028/5.jpg",
-   "catalog/13028/6.jpg",
-   "catalog/13028/7.jpg",
-   "catalog/13028/8.jpg",
-   "catalog/13028/9.jpg",
-   "catalog/13028/10.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/13028",
   "parser": 3,
   "hd": true,
   "hdv": 2
