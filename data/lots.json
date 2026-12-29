@@ -1,5 +1,294 @@
 [
  {
+  "id": 14453,
+  "slug": "ktm-790-adventure-r-2020-14453",
+  "type": "moto",
+  "brand": "KTM",
+  "model": "790 Adventure R",
+  "name": "KTM 790 Adventure R",
+  "raw": "KTM 790 Adventure R",
+  "year": 2020,
+  "km": 5900,
+  "volume": "790 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 924000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-29T12:22:21+00:00",
+  "features": [
+   "Без ДТП",
+   "Защита двигателя",
+   "Алюминиевая защита"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "KTM 790 Adventure R в белом цвете, объём двигателя 790 cc. Без ДТП. дополнительные опции стоимостью около 3 млн вон: двухканальный видеорегистратор, защита двигателя, алюминиевая защита, подогрев рукояток. Передняя шина с остатком более 80%, задняя шина новая. Цепь и звёзды в хорошем состоянии. Проведена комплексная техническая проверка по более чем 20 пунктам, выполнено базовое обслуживание двигателя и основных узлов."
+   }
+  ],
+  "photos": [
+   "catalog/14453/1.jpg",
+   "catalog/14453/2.jpg",
+   "catalog/14453/3.jpg",
+   "catalog/14453/4.jpg",
+   "catalog/14453/5.jpg",
+   "catalog/14453/6.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14453",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14448,
+  "slug": "suzuki-gsx-r1000r-2027-14448",
+  "type": "moto",
+  "brand": "Suzuki",
+  "model": "GSX-R1000R",
+  "name": "Suzuki GSX-R1000R",
+  "raw": "Suzuki GSX-R1000R",
+  "year": 2027,
+  "km": null,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 2162000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-29T12:18:18+00:00",
+  "features": [
+   "Новый Suzuki GSX-R1000R в синем цвете",
+   "Новый мотоцикл от официального дилера",
+   "Не эксплуатировался"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Новый Suzuki GSX-R1000R в синем цвете, объём двигателя 1000 cc. Новый мотоцикл от официального дилера, не эксплуатировался."
+   }
+  ],
+  "photos": [
+   "catalog/14448/1.jpg",
+   "catalog/14448/2.jpg",
+   "catalog/14448/3.jpg",
+   "catalog/14448/4.jpg",
+   "catalog/14448/5.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14448",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14443,
+  "slug": "ducati-streetfighter-v4-s-2020-14443",
+  "type": "moto",
+  "brand": "Ducati",
+  "model": "Streetfighter V4 S",
+  "name": "Ducati Streetfighter V4 S",
+  "raw": "Ducati Streetfighter V4 S",
+  "year": 2020,
+  "km": 11000,
+  "volume": "1103 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1675000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-29T12:14:38+00:00",
+  "features": [
+   "Без ДТП",
+   "Без падений",
+   "Аккуратная эксплуатация"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Ducati Streetfighter V4 S в красном цвете, объём двигателя 1103 cc. Без ДТП, без падений, аккуратная эксплуатация, своевременное обслуживание. Установлен комплект карбоновых элементов Fullsix: крышка бака, накладки и другие детали. Дополнительно установлены крышка топливного бака CNC, задний обтекатель DBK, защита GB Racing, оригинальные рукоятки Ducati, карбоновый козырёк Performance, выхлопная система и защита радиатора Evotech. Недавно заменён модуль моторного масла (7100). Расходные материалы менять не требуется, подтёков масла нет."
+   }
+  ],
+  "photos": [
+   "catalog/14443/1.jpg",
+   "catalog/14443/2.jpg",
+   "catalog/14443/3.jpg",
+   "catalog/14443/4.jpg",
+   "catalog/14443/5.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14443",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14438,
+  "slug": "harley-davidson-fat-boy-114-2019-14438",
+  "type": "moto",
+  "brand": "Harley-Davidson",
+  "model": "Fat Boy 114",
+  "name": "Harley-Davidson Fat Boy 114",
+  "raw": "Harley-Davidson Fat Boy 114",
+  "year": 2019,
+  "km": 16070,
+  "volume": "1868 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1239000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-29T12:11:28+00:00",
+  "features": [
+   "Отличное техническое состояние",
+   "Без ДТП",
+   "Установлен выхлоп S&S"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Harley-Davidson Fat Boy 114 в чёрном цвете, объём двигателя 1868 cc. Отличное техническое состояние, без ДТП. Установлен выхлоп S&S (изменение конструкции официально оформлено). Заменены передняя и задняя шины Michelin, моторное масло, масло трансмиссии и первичной передачи — оригинальные расходные материалы Harley-Davidson. Дополнительно установлены защитные дуги двигателя, держатель смартфона, индикатор CTEK, оригинальные кожаные боковые кофры Harley-Davidson, рукоятки Kahuna Collection и оригинальное ветровое стекло."
+   }
+  ],
+  "photos": [
+   "catalog/14438/1.jpg",
+   "catalog/14438/2.jpg",
+   "catalog/14438/3.jpg",
+   "catalog/14438/4.jpg",
+   "catalog/14438/5.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14438",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14430,
+  "slug": "honda-cb1000-hornet-sp-2025-14430",
+  "type": "moto",
+  "brand": "Honda",
+  "model": "CB1000 Hornet",
+  "name": "Honda CB1000 Hornet SP",
+  "raw": "Honda CB1000 Hornet SP",
+  "year": 2025,
+  "km": null,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1350000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-29T09:20:24+00:00",
+  "features": [
+   "Новая Honda CB1000 Hornet SP",
+   "Чёрный цвет"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Новая Honda CB1000 Hornet SP, объём двигателя 1’000 cc, чёрный цвет. На момент публикации действует специальная скидка 2,5 млн ₩ от базовой цены нового мотоцикла."
+   }
+  ],
+  "photos": [
+   "catalog/14430/1.jpg",
+   "catalog/14430/2.jpg",
+   "catalog/14430/3.jpg",
+   "catalog/14430/4.jpg",
+   "catalog/14430/5.jpg",
+   "catalog/14430/6.jpg",
+   "catalog/14430/7.jpg",
+   "catalog/14430/8.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14430",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14425,
+  "slug": "honda-cbr650r-2024-14425",
+  "type": "moto",
+  "brand": "Honda",
+  "model": "CBR650R",
+  "name": "Honda CBR650R",
+  "raw": "Honda CBR650R",
+  "year": 2024,
+  "km": 7565,
+  "volume": "649 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 986000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-29T09:16:20+00:00",
+  "features": [
+   "Чёрный цвет",
+   "По заявлению продавца",
+   "Указана возможность торга"
+  ],
+  "body": [
+   {
+    "k": "li",
+    "t": "Объём двигателя 649 cc, чёрный цвет"
+   },
+   {
+    "k": "p",
+    "t": "По заявлению продавца, шины и расходные материалы практически новые, базовая техническая проверка уже проведена. Указана возможность торга."
+   }
+  ],
+  "photos": [
+   "catalog/14425/1.jpg",
+   "catalog/14425/2.jpg",
+   "catalog/14425/3.jpg",
+   "catalog/14425/4.jpg",
+   "catalog/14425/5.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14425",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
+  "id": 14422,
+  "slug": "bmw-s-1000-rr-racing-package-2023-14422",
+  "type": "moto",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "name": "BMW S 1000 RR Racing Package",
+  "raw": "BMW S1000RR Racing Package",
+  "year": 2023,
+  "km": 2511,
+  "volume": "1000 см³",
+  "power": null,
+  "drive": null,
+  "gearbox": null,
+  "price": 1747000,
+  "priceLabel": "под ключ",
+  "date": "2026-12-29T09:10:21+00:00",
+  "features": [
+   "Версия Racing Package",
+   "Кованые колёсные диски",
+   "Установлен выхлоп Akrapovič"
+  ],
+  "body": [
+   {
+    "k": "p",
+    "t": "Версия Racing Package. Кованые колёсные диски, установлен выхлоп Akrapovič. Полностью безаварийный мотоцикл"
+   },
+   {
+    "k": "li",
+    "t": "Отличное состояние, небольшой пробег"
+   }
+  ],
+  "photos": [
+   "catalog/14422/1.jpg",
+   "catalog/14422/2.jpg",
+   "catalog/14422/3.jpg"
+  ],
+  "post": "https://t.me/koreamotocycles_veltor/8/14422",
+  "parser": 3,
+  "hd": true,
+  "hdv": 2
+ },
+ {
   "id": 14411,
   "slug": "renault-samsung-xm3-1-6-re-2022-14411",
   "type": "car",
@@ -38680,48 +38969,6 @@
    "catalog/9445/4.jpg"
   ],
   "post": "https://t.me/koreamotocycles_veltor/8/9445",
-  "parser": 3,
-  "orig": true
- },
- {
-  "id": 9441,
-  "slug": "honda-cbr650r-abs-2024-9441",
-  "type": "moto",
-  "brand": "Honda",
-  "model": "CBR650R",
-  "name": "Honda CBR650R ABS",
-  "raw": "Honda CBR650R ABS",
-  "year": 2024,
-  "km": 7565,
-  "volume": "649 см³",
-  "power": null,
-  "drive": null,
-  "gearbox": null,
-  "price": 1000000,
-  "priceLabel": "под ключ",
-  "date": "2026-11-14T02:55:57+00:00",
-  "features": [
-   "Было левое боковое скольжение",
-   "Установлены кофр Bonamici",
-   "Держатель телефона на руле и USB-порт"
-  ],
-  "body": [
-   {
-    "k": "li",
-    "t": "Honda CBR650R ABS в чёрном цвете с красными акцентами. Было левое боковое скольжение"
-   },
-   {
-    "k": "p",
-    "t": "После происшествия выполнен ремонт в официальном дилерском центре Honda, включая восстановление геометрии руля и баланса мотоцикла. Повреждённый пластик заменён на оригинальные детали Honda. Установлены кофр Bonamici, держатель телефона на руле и USB-порт. Шины и расходные материалы практически в новом состоянии. Основное техническое обслуживание выполнено, мотоцикл готов к эксплуатации."
-   }
-  ],
-  "photos": [
-   "catalog/9441/1.jpg",
-   "catalog/9441/2.jpg",
-   "catalog/9441/3.jpg",
-   "catalog/9441/4.jpg"
-  ],
-  "post": "https://t.me/koreamotocycles_veltor/8/9441",
   "parser": 3,
   "orig": true
  },
